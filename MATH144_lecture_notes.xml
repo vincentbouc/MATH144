@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude">
+    
+    <docinfo>
+        <macros>
+            \DeclareMathOperator{\Tr}{Tr}
+	</macros>
+	<rename element="note">Concept</rename>
+	<rename element="references">Further readings</rename>
+    </docinfo>
+    
+    <book xml:id="notes">
+    	<title>MATH 144</title>
+    	<subtitle>Calculus for the Physical Sciences I</subtitle>
+    	
+    	<xi:include href="MATH144_front_matter.xml" />
+        
+	<xi:include href="MATH144_review.xml" />
+
+	<xi:include href="MATH144_preview.xml" />
+        
+        <xi:include href="MATH144_limits.xml" />
+        
+	<xi:include href="MATH144_differentiation.xml"/>
+
+	<xi:include href="MATH144_integration.xml"/>
+
+	<xi:include href="MATH144_functions_curves.xml"/>
+
+        <xi:include href="MATH144_applications_of_differentiation.xml"/>
+            </book>
+</pretext>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="preview">
+	<title>A preview of calculus</title>
+	
+	<section xml:id="section-preview">
+		<title>A preview of differential and integral calculus from kinematics</title>
+		<introduction>
+		<p>We start with a preview of what differential and integral calculus is all about. We start from the point of view of kinematics. We study how differential calculus, and the notion of derivative, is intimately connected to the ideas of rate of change and velocity. We then look at integral calculus, and the notion of integral, and see how it relates to the ideas of area and distance. In both cases, we realize that the notion of <q>limit</q> is key. Those are the foundations of calculus, which we will study throughout this course.</p>
+
+			<p>We are deliberately imprecise in this section: the aim is simply to give an overview of the foundational concepts of calculus, which we will develop more rigorously during the semester.</p>
+		</introduction>
+
+	<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Explain the difference between average and instantaneous velocity.</li>
+				<li>Describe the limit process that arises in the computation of an instantaneous velocity.</li>
+				<li>Describe and illustrate how to approximate the area under a curve using approximating rectangles.</li>
+				<li>Describe the limit process that arises in the computation of the area under a curve.</li>
+				<li>Relate the calculation of the area under a curve to the calculation of the distance covered in kinematics.</li>
+			</ul>
+		</objectives>
+
+		
+
+		<subsection xml:id="subsection-preview-videos">
+			<title>Instructional videos</title>
+
+								<video youtube="LzwagSBAUYY" xml:id="video-L21a"></video>
+						<video youtube="h3qphnxINIE" xml:id="video-L21b"></video>
+			
+				
+
+		</subsection>
+
+		<subsection xml:id="subsection-preview-summary">
+			<title>Key concepts</title>
+
+			<note>
+				<title>Derivative, rate of change and velocity</title>
+				<p>Given a function <m>f</m>:</p>
+				<ul>
+					<li> The <term>average rate of change</term> of <m>f</m> over the interval <m>[x_1, x_2]</m> is given by
+					<me>\frac{f(x_2) - f(x_1)}{x_2- x_1}.</me></li>
+				<li>The <term>instantaneous rate of change</term> of <m>f</m> at <m>x=c</m> is called the <term>derivative</term> of <m>f</m> at <m>x=c</m> and is denoted by <m>f'(c)</m> or <m>\frac{df}{dx}\Big|_{x=c}</m>. It is given by the limit
+				<me>f'(c) = \lim_{x \to c} \frac{f(x) - f(c)}{x-c}.</me>
+					The limit here means that we take the average rate of change over an interval <m>[x,c]</m> with <m>c</m> as close as possible to <m>x</m>.</li>
+				<li>If the function <m>f</m> is the position function of an object, then its average rate of change is the <term>average velocity</term> of the object over a time interval, while its instantaneous rate of change is its <term>instantaneous velocity</term>.</li>
+			</ul>
+		</note>
+
+		<note>
+			<title>Integral, distance and area</title>
+			<p>Let <m>v(t)</m> be the velocity function of an object, and assume that it is always positive (for simplicity):</p>
+				<ul>
+					<li>The distance covered by the object between <m>t_1</m> and <m>t_2</m> can be obtained by calculating the area under the graph of <m>v(t)</m> between <m>t=t_1</m> and <m>t=t_2</m>.</li>
+					<li>An approximation can be obtained by slicing the area into rectangles of width <m>\Delta t</m> and summing over the areas of the rectangles. </li>
+					<li>By taking the limit <m>\Delta t \to 0</m> (equivalently, by sending the number of rectangles to infinity), we obtain an exact expression for the area under the graph and the distance covered. The resulting expression is called the <term>integral of the function <m>v(t)</m> between <m>t=t_1</m> and <m>t=t_2</m></term>, and is written as <me>\int_{t_1}^{t_2} v(t)\ dt.</me> It is the <q>inverse operation of differentiation</q>, as we will see later on when we study the Fundamental Theorem of Calculus.</li>
+				</ul>
+
+			</note>
+				
+
+		</subsection>
+
+		<references>
+				<biblio> <url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_velocity.html">Section 1.2 in CLP1</url></biblio>
+	
+		</references>
+
+	</section>
+
+	
+	<section xml:id="section-tangent">
+		<title>Tangent lines and derivatives</title>
+
+		<introduction>
+			<p>In the previous section we introduced the concept of derivative through kinematics. Here we see that the derivative also has a deep interpretation in geometry, as calculating the slope of the tangent line to the graph of a function. We study our first <q>tangent line problem</q>, which leads us to the question of how to evaluate (and define) limits.</p>
+		</introduction>
+
+	<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Describe and illustrate the connection between the velocity and tangent problems.</li>
+				<li>Explain the difference between the slope of a secant line connecting two points on a curve and the slope of the tangent line to a curve at a point.</li>
+				<li>Describe the limit process that arises in the calculation of the slope of a tangent line.</li>
+				<li>Use correct notation for the limit process, to represent the slope of a tangent line as an appropriate limit of the slope of a secant line.</li>
+				<li>Calculate the equation of the tangent line for simple functions.</li>
+			</ul>
+		</objectives>
+
+
+		
+
+		<subsection xml:id="subsection-tangent-videos">
+			<title>Instructional videos</title>
+
+						<video youtube="8DNxR8jW2SU" xml:id="video-L22a"></video>
+							<video youtube="t6oAlqvUHjw" xml:id="video-L22b"></video>
+		
+		</subsection>
+
+
+		<subsection xml:id="subsection-tangent-summary">
+			<title>Key concepts</title>
+
+			<note>
+				<title>Secant line</title>
+				<p>Given two points <m>P_1(c,f(c))</m> and <m>P_2(x_2,f(x_2))</m> on the graph of a function <m>f</m>, the <term>slope of the secant line through <m>P_1</m> and <m>P_2</m></term> is given by
+			<me>m_{P_1 P_2} = \frac{f(x_2) - f(c)}{x_2 - c}.</me>
+				Equivalently, defining <m>x_2 = c+h</m>, it can be written as
+				<me>m_{P_1 P_2} = \frac{f(c+h) - f(c)}{h}.</me>
+					This is known as the <term>difference quotient</term> of the function <m>f</m> at <m>x=c</m>.</p>
+			</note>
+			<note>
+				<title>Tangent line</title>
+				<p>The <term>slope of the tangent line to the curve <m>y=f(x)</m> at <m>P_1(c,f(c))</m></term> is obtained by taking the limit <m> x_2 \to c</m> or, equivalently, <m>h \to 0</m>:
+				<md><mrow>m =\amp \lim_{x_2 \to c} \frac{f(x_2) - f(c)}{x_2 - c}</mrow>
+					<mrow>=\amp \lim_{h \to 0} \frac{f(c+h)- f(c)}{h}.</mrow>
+				</md>
+					Thus, <m>m</m> is precisely equal to the derivative of <m>f</m> at <m>x=c</m>; that is, <m>m = f'(c)</m>.
+				</p>
+			</note>
+
+		</subsection>
+
+		<references>
+			<biblio> <url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_first_lim.html">Section 1.1 in CLP1</url></biblio>
+	</references>
+
+</section>
+
+
+
+
+</chapter>
+

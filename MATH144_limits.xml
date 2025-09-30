@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="limits">
+	<title>Limits</title>
+
+	<section xml:id="section-limits-informal">
+		<title>An informal definition of limits</title>
+	<introduction>
+		<p>Our brief overview of calculus convinced us that the study of limits is foundational in calculus. In this section we give an informal definition of limits, and show how the value of a limit can (sometimes, but not always) be estimated using tables of values. We also define the notion of one-sided limits.</p>
+	</introduction>
+
+	<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Explain and illustrate the concept of the limit of a function <m>f(x)</m> as <m>x</m> approaches <m>a</m>.</li>
+				<li>Construct examples of limits that exist and examples of limits that do not exist.</li>
+				<li>Identify a given limit (or conclude that it does not exist) from the graph of a function.</li>
+				<li>Explain the difference between left- and right-sided limits.</li>
+				<li>Relate limits to one-sided limits.</li>
+				<li>Estimate the value of a limit using a table of values.</li>
+			</ul>
+			</objectives>
+
+			<subsection xml:id="subsection-limits-informal-videos">
+				<title>Instructional video</title>
+								<video youtube="07s1XkBToeU"></video>
+					</subsection>
+
+			<subsection xml:id="subsection-limits-informal-summary">
+				<title>Key concepts</title>
+
+				<note>
+					<title>The informal definition of limits</title>
+					<p>We write
+					<me>
+\lim_{x \to a} f(x) = L,
+					</me>
+						and say that <alert>the limit of <m>f(x)</m>, as <m>x</m> approaches <m>a</m>, is equal to <m>L</m></alert>, if we can make the values of <m>f(x)</m> arbitrarily close to <m>L</m> by taking <m>x</m> sufficiently close to <m>a</m> (on either side of <m>a</m>) but not equal to <m>a</m>.</p>
+					<p>
+							Note that saying that <m>\displaystyle \lim_{x \to a} f(x) = L</m> is <alert>not the same</alert> as saying that <m>f(a) = L</m>. The former is about the behaviour of <m>f(x)</m> for <m>x</m> near <m>a</m>, while the latter is the value of the function <m>f(x)</m> at the point <m>x=a</m>.</p>
+					</note>
+					<note>
+						<title>Estimating the value of a limit using a table of values</title>
+						<p>
+								We can often estimate <m>\displaystyle \lim_{x \to a} f(x)</m> by writing down a table of values for the function <m>f(x)</m> with <m>x</m> closer and closer to <m>a</m> (from both sides). </p>
+						</note>
+						<note>
+							<title>One-sided limits</title>
+							<p>We write
+							<me>
+\lim_{x \to a^-} f(x) = L,
+							</me>
+								if <m>f(x)</m> gets close to <m>L</m> when <m>x</m> approaches <m>a</m> <alert>from the left</alert> (from <alert>below</alert>), and
+								<me>
+\lim_{x \to a^+} f(x) = L,
+								</me>
+									if <m>f(x)</m> gets close to <m>L</m> when <m>x</m> approaches <m>a</m> <alert>from the right</alert> (from <alert>above</alert>).</p>
+							</note>
+							<note>
+								<title>Limits vs one-sided limits</title>
+
+<p>Note that
+<me>
+\lim_{x \to a} f(x) = L
+</me>
+<alert>if and only if</alert>
+<me>
+\lim_{x \to a^-} f(x) = L \qquad \text{and} \qquad \lim_{x \to a^+} f(x) = L.
+</me>
+</p>
+</note>
+</subsection>
+
+<references>
+	<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_lim_func.html">Section 1.3 in CLP1</url></biblio>
+</references>
+</section>
+
+
+
+<section xml:id="section-limits-formal">
+	<title>The formal definition of limits</title>
+	<introduction>
+		<p>The informal definition of limits given in the previous subsection is imprecise, since we have not defined what it means to say <q>arbitrarily close</q> and <q>sufficiently close</q>. The formal definition of limits makes such statements precise.</p>
+	</introduction>
+
+	<objectives>
+		<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>State the formal definition of limits.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-limits-formal-videos">
+			<title>Instructional video</title>
+
+			<p>There is no instructional video on this particular topic. It will be covered during the live lecture.</p>
+		</subsection>
+
+		<subsection xml:id="subsection-limits-formal-summary">
+			<title>Key concepts</title>
+			<note>
+				<title>The formal definition of limits</title>
+				<p>Let <m>a \in \mathbb{R}</m>, and let <m>f</m> be a function defined on some open interval that contains <m>x=a</m>, except possibly at <m>x=a</m> itself. Then we write
+				<me>
+\lim_{x \to a} f(x) = L,
+				</me>
+					and say that the <alert>limit of <m>f(x)</m>, as <m>x</m> approaches <m>a</m>, is <m>L</m></alert>, if and only if for every real number <m>\epsilon > 0</m>, there exists a real number <m>\delta > 0</m> such that:
+					<me>\text{if }  0 \lt |x-a| \lt \delta, \text{  then  } 
+						|f(x) - L | \lt \epsilon.
+					</me>
+						Since <m>\epsilon</m> is an arbitrary positive number, what this says is that we can make the distance between <m>f(x)</m> and <m>L</m> arbitrarily small, by taking the distance between <m>x</m> and <m>a</m> sufficiently small.</p>
+			</note>
+		</subsection>
+
+		<references>
+			<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_opt_formal_limit.html">Section 1.7 in CLP1</url></biblio>
+		</references>
+	</section>
+
+
+	<section xml:id="section-limits-infinite">
+		<title>Infinite limits and vertical asymptotes</title>
+		<introduction>
+			<p>So far we have studied limits that <q>exist</q>, in the sense that as <m>x</m> approaches <m>a</m>, the value of the function <m>f(x)</m> gets arbitrarily close to a finite value <m>L</m>. But there is another interesting case: sometimes the value of <m>f(x)</m> becomes arbitrarily large (either positive or negative) as <m>x \to a</m>. This is the concept of <q>infinite limits</q>, which is what we study in this section. We also study the related concept of vertical asymptotes.</p>
+		</introduction>
+
+		<objectives>
+						<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Evaluate infinite limits.</li>
+				<li>Explain and illustrate the connection between infinite limits and vertical asymptotes.</li>
+				<li>Determine whether a limit exists or not.</li>
+				<li>Determine the vertical asymptotes of the graph of a function.</li>
+			</ul>
+		</objectives>
+
+
+		<subsection xml:id="subsection-limits-infinite-videos">
+			<title>Instructional video</title>
+		
+			<video youtube="t58_ahWlIB8"></video>
+				</subsection>
+
+		<subsection xml:id="subsection-limits-infinite-summary">
+			<title>Key concepts</title>
+			<note>
+				<title>Infinite limits</title>
+				<p>Let <m>f(x)</m> be a function that is defined near <m>x=a</m> (but not necessarily at <m>x=a</m>).</p>
+
+				<p>We write
+				<me>
+\lim_{x \to a} f(x) = \infty,
+				</me>
+					and say that <alert>the limit of <m>f(x)</m>, as <m>x</m> approaches <m>a</m>, is infinity</alert>
+						if the values of <m>f(x)</m> can be made arbitrarily large and positive by taking <m>x</m> sufficiently close to <m>a</m> (on either side of <m>a</m>) but not equal to <m>a</m>.</p>
+					<p>
+Similarly, we write 
+						<me>
+\lim_{x \to a} f(x) = - \infty,
+						</me>
+							and say that <alert>the limit of <m>f(x)</m>, as <m>x</m> approaches <m>a</m>, is negative infinity</alert>
+								if the values of <m>f(x)</m> can be made arbitrarily large and negative by taking <m>x</m> sufficiently close to <m>a</m> (on either side of <m>a</m>) but not equal to <m>a</m>.</p>
+						</note>
+
+						<note>
+							<title>Vertical asymptotes</title>
+							<p>
+								The line <m>x=a</m> is called a <term>vertical asymptote</term> of the curve <m>y=f(x)</m> if either
+								<me>
+\lim_{x \to a^-} f(x) = \pm \infty \qquad \text{or} \qquad \lim_{x \to a^+} f(x) = \pm \infty \qquad \text{or both.}
+								</me>
+									Note that the function <m>f(x)</m> does not have to blow up on both sides of <m>x=a</m> for it to be a vertical asymptote; as long as the limit is infinite on one side of <m>x=a</m> it is a vertical asymptote.</p>
+							</note>
+
+							<note>
+								<title>Existence of limits</title>
+								<p>
+										We say that <m>\displaystyle \lim_{x \to a} f(x)</m> <term>exists</term> if <m>\displaystyle \lim_{x \to a} f(x) = L</m>, with <m>L</m> a <alert>finite number</alert> (<m>L=0</m> is perfectly fine).</p>
+									<p>
+											So there are two reasons why a limit may not exist:</p>
+										<ol>
+											<li> The left-sided and right-sided limits may be different:
+											<me>
+\lim_{x \to a^+} f(x) \neq \lim_{x \to a^-} f(x),
+											</me>
+in which case we write that
+											<me>
+\lim_{x \to a} f(x) \text{ DNE}.
+										</me></li>
+										<li>
+The limit may be infinite. In this case we write
+												<me>
+\lim_{x \to a} f(x) = \pm \infty,
+												</me>
+													keeping in mind that the limit does not exist since <m>\pm \infty</m> is not a finite number.</li>
+											</ol>
+										</note>
+									</subsection>
+
+									<references>
+										<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_lim_func.html">Section 1.3 in CLP1</url></biblio>
+									</references>
+	</section>
+
+
+
+												<section xml:id="section-evaluate-limits">
+													<title>How to evaluate limits</title>
+													<introduction>											<p>Well, now that we know everything about limits, why not evaluate them? Let us now study various techniques to evaluate limits!</p>
+													</introduction>
+
+													<objectives>
+																<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Evaluate a given limit (or conclude that it does not exist) using the limit laws and algebraic manipulations such as factoring, making a common denominator and/or rationalizing the numerator or denominator.</li>
+				<li>
+						For the limit of a quotient function <m>f(x)/g(x)</m>, distinguish between three possible outcomes (<m>L</m>, <q><m>A/0</m></q> where <m>A</m> is not equal to <m>0</m>, and <q><m>0/0</m></q>).</li>
+	<li>
+									Explain, illustrate and apply the Squeeze Theorem.</li>
+													</ul>
+
+													</objectives>
+
+													<subsection xml:id="subsection-evaluate-limits-videos">
+														<title>Instructional video</title>
+																													<video youtube="xdq7x-HjceA"></video>
+															</subsection>
+													<subsection xml:id="subsection-evaluate-limits-summary">
+														<title>Key concepts</title>
+														<note>
+															<title>Limit laws</title>
+															<p>
+																	Assume that <m>\displaystyle \lim_{x \to a} f(x)</m> and <m>\displaystyle \lim_{x \to a} g(x)</m> exist. Then:</p>
+																<ul>
+																	<li> <term>Limit of a constant:</term> <m>\displaystyle \lim_{x \to a} c = c</m> for any <m>c \in \mathbb{R}</m>.</li>
+																	<li><term>Limit of <m>x</m>:</term> <m>\displaystyle \lim_{x \to a} x = a</m>.</li>
+																	<li><term>Sum rule:</term> <m>\displaystyle \lim_{x \to a} (f(x) \pm g(x)) = \lim_{x \to a} f(x) \pm \lim_{x \to a} g(x)</m>.</li>
+																	<li><term>Product rule:</term> <m>\displaystyle \lim_{x \to a} \left( f(x) \cdot g(x) \right) = \left( \lim_{x \to a} f(x) \right) \left( \lim_{x \to a} g(x) \right).</m></li>
+																	<li><term>Quotient rule:</term> <m>\displaystyle \lim_{x \to a} \frac{f(x)}{g(x)} = \frac{\underset{x \to a}{\text{lim}}f(x)}{\underset{x \to a}{\text{lim}} g(x)}</m> if <m>\displaystyle \lim_{x \to a} g(x) \neq 0</m>.</li>
+																	<li><term>Root rule:</term> <m>\displaystyle \lim_{x \to a} \left( f(x) \right)^{1/n} = \left( \lim_{x \to a} f(x) \right)^{1/n}</m>, where <m>n</m> is a positive integer. For <m>n</m> even we require that <m>\displaystyle \lim_{x \to a} f(x) >0</m> so that the root is real and the limit is well defined.</li>
+																</ul>
+															</note>
+		
+															<note>
+																<title>Simplifying a function</title>
+																<p>
+																	If <m>f(x) = g(x)</m> for <m>x \neq a</m>, then
+																	<me>\displaystyle
+																		\lim_{x \to a} f(x) = \lim_{x \to a} g(x),												</me>
+																			provided the limits exist. In practice, what this means is that when you are evaluating <m>\displaystyle \lim_{x \to a} f(x)</m>, then you can manipulate <m>f(x)</m> by simplifying it using things like factorization, rationalization, common denominator, etc., assuming that <m>x \neq a</m>, and it will not change the limit.</p>
+																	</note>
+																											<note>
+																	<title>Flowchart</title>
+																	<p>
+																			This flowchart is for calculating the limit <me>\displaystyle \lim_{x \to a} \frac{f(x)}{g(x)}</me> for simple enough functions <m>f(x)</m> and <m>g(x)</m> (not piecewise-defined, no absolute values, etc.)  such that both <m>f(a)</m> and <m>g(a)</m> are finite. This is the form of many functions that we will encounter for the time being. If your function is not of this form, you may first need to use algebraic techniques, such as common denominator, to transform it into this form.</p>
+																		<figure>
+																			<image source="images/flowchart.jpg" />
+																			<caption>Flowchart for evaluating limits</caption>
+																		</figure>
+																	</note>
+
+
+						<note>
+																		<title>Squeeze theorem</title>
+																		<p>
+																			First, if <m>f(x)\leq g(x)</m> for all <m>x</m> near <m>a</m> (except possibly at <m>x=a</m>), and if the limits of both functions exist as <m>x</m> approaches <m>a</m>, then
+																			<me>\lim_{x\to a}f(x)\leq\lim_{x\to a}g(x).</me>
+																		</p>
+
+																		<p>The <term>Squeeze theorem</term> states that, if <m>g(x)\leq f(x)\leq h(x)</m> for all <m>x</m> near <m>a</m> (except possibly at <m>x=a</m>), and if
+																		<me>\lim_{x\to a}g(x)=\lim_{x\to a}h(x)=L, \qquad \text{then} \qquad \lim_{x\to a}f(x)=L.</me>
+																	</p>
+																</note>
+
+																</subsection>
+
+																<references>
+																	<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/section-10.html">Section 1.4 of CPL1</url></biblio>
+																</references>
+															
+
+															</section>
+
+
+
+	<section xml:id="section-continuity">
+		<title>Continuity</title>
+		<introduction>
+			<p>We encountered some functions whose values become arbitrarily large as <m>x \to a</m>. Those are examples of functions that are not <q>continuous</q>. Roughly speaking, a function is continuous if you can draw the graph of the function without lifting your pen. In this section we study the notion of continuity in more detail.</p>
+		</introduction>
+
+		<objectives>
+						<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Explain and illustrate the definition of continuity.</li>
+				<li>Explain and illustrate infinite, jump, and removable discontinuities.</li>
+				<li>Apply the definition of continuity to determine whether or not a function is continuous at a point.</li>
+			</ul>
+		</objectives>
+
+
+		<subsection xml:id="subsection-continuity-videos">
+			<title>Instructional video</title>
+			<p>There is no instructional video on this particular topic. It will be covered during the live lecture.</p>
+			</subsection>
+
+		<subsection xml:id="subsection-continuity-summary">
+			<title>Key concepts</title>
+
+										<note>
+											<title>Continuity</title>
+											<p>
+												A function <m>f(x)</m> is <term>continuous at <m>x=a</m></term> if
+												<me>
+\lim_{x \to a} f(x) = f(a).
+												</me>
+													Thus, for a function to be continuous, it must satisfy the three conditions:</p>
+												<ol>
+													<li> <m>f(a)</m> exists;</li>
+													<li><m>\displaystyle \lim_{x \to a} f(x)</m> exists;</li>
+													<li><m>\displaystyle \lim_{x \to a} f(x) = f(a)</m>.</li>
+												</ol>
+												<p>
+														A function is <term>continuous on an interval</term> if it is continuous at every point in the interval. Practically, it is continuous over an interval if you can draw the graph of the function over this interval without lifting your pen.</p>
+
+													<p>
+														A function is <term>continuous from the right at <m>x=a</m></term> if
+														<me>
+\lim_{x \to a^+} f(x) = f(a),										</me>
+															while it is <term>continuous from the left at <m>x=a</m></term> if
+															<me>
+\lim_{x \to a^-} f(x) = f(a),												</me>
+														</p>
+													</note>
+
+													<note><title>Combining continuous functions</title>
+														<p>Let <m>a, c \in \mathbb{R}</m>, and <m>f(x), g(x)</m> be functions that are continuous at <m>x=a</m>. Then the following functions are also continuous at <m>x=a</m>:
+														<md>
+															<mrow>\amp f(x) + g(x),</mrow>
+															<mrow>\amp f(x)-g(x),</mrow>
+															<mrow>\amp c f(x),</mrow>
+															<mrow>\amp f(x) g(x),</mrow>
+															<mrow>\amp \frac{f(x)}{g(x)} \qquad \text{provided }g(a) \neq 0 .</mrow>
+													</md></p>
+													</note>
+
+													<note><title>Some continuous functions</title>
+
+					<p>											The following functions are continuous at every point in their domain: polynomials, rational functions, root functions, trigonometric functions, exponential functions, and logarithmic functions. Most functions that appear in physics are continuous.</p>
+				</note>
+
+				<note><title>Composition of continuity</title>
+					<p>Let <m>f(x)</m> be a function that is continuous at <m>x=b</m>, and <m>\displaystyle \lim_{x \to a} g(x) = b</m>. Then <me>\lim_{x \to a} f(g(x)) = f(b) = f \left( \lim_{x \to a} g(x) \right).</me></p>
+					<p>Thus, if <m>g(x)</m> is continous at <m>x=a</m>, we have that <m>\displaystyle \lim_{x \to a} g(x) = g(a).</m> Therefore <me> \lim_{x \to a} f(g(x)) = f(g(a)),</me>
+						that is, the composition <me> (f \circ g)(x) = f ( g (x) )</me> is continuous at <m>x=a</m>.</p>
+			</note>													</subsection>
+													<references>
+														<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/section-12.html">Section 1.6 in CLP1</url></biblio>
+													</references>
+												</section>
+
+
+																
+															<section xml:id="section-limits-infinity">
+																<title>Limits at infinity and horizontal asymptotes</title>
+																<introduction><p>We finally introduce one last type of limits, namely limits at infinity, and the related concept of horizontal asymptotes. These concern the behaviour of functions when you take the argument to be arbitrarily large (either positive or negative).</p>
+																</introduction>
+																<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Evaluate limits at infinity.</li>
+				<li>Explain and illustrate the connection between limits at infinity and horizontal asymptotes.</li>
+				<li>Find the horizontal asymptotes, if any, of a function.</li>	
+			</ul>
+		</objectives>
+				<subsection xml:id="subsection-limits-infinity-videos">
+					<title>Instructional video</title>
+										<video youtube="nlfLXbGAeEU" />
+								</subsection>
+
+				<subsection xml:id="subsection-limits-infinity-summary">
+					<title>Key concepts</title>
+					<note>
+						<title>Limits at infinity</title>
+<p>
+	Let <m>f(x)</m> be a function defined on some interval <m>(a, \infty)</m>. Then
+	<me>
+\lim_{x \to \infty} f(x) = L
+	</me>
+		if the values of <m>f(x)</m> can be made <alert>arbitrarily close to <m>L</m> by requiring <m>x</m> to be sufficiently large</alert>.</p>
+	<p>
+		Similarly, for a function <m>f(x)</m> defined on some interval <m>(-\infty, a)</m>,	
+		<me>
+\lim_{x \to -\infty} f(x) = L
+		</me>
+			if the values of <m>f(x)</m> can be made <alert>arbitrarily close to <m>L</m> by requiring <m>x</m> to be sufficiently large but negative</alert>.</p>
+		<p>
+				In other words, we are looking at whether the function converges to a finite number <m>L</m> as <m>x</m> becomes very large either on the positive or negative side.</p>
+			<p>
+Note that this definition can be generalized to include limits at infinity that are infinite:
+				<me>\displaystyle \lim_{x \to \infty} f(x) = \infty</me>
+					means that the values of <m>f(x)</m> can be made <alert>arbitrarily large for <m>x</m> sufficiently large</alert>. A similar definition holds for <m>- \infty</m>.</p>
+				<p>
+						It can also happen that limits at infinity DNE, such as <m>\displaystyle \lim_{x \to \infty} \sin (x)</m>.</p>
+				</note>
+
+				<note>
+					<title>Some useful limits</title>
+
+					<p>For all rational numbers <m>r>0</m>,
+					<me>
+\lim_{x \to \infty} \frac{1}{x^r} = 0,
+					</me>
+						and for all rational numbers <m>r>0</m> such that <m>x^r</m> is well defined for all <m>x</m>,
+						<me>
+\lim_{x \to -\infty} \frac{1}{x^r} = 0.
+						</me>
+					</p>
+				</note>
+				<note>
+					<title>Tip to evaluate limits at infinity for rational functions</title>
+					<p>To evaluate limits at infinity for rational functions (it also works for ratios of functions involving roots), divide both numerator and denominator by the largest power of <m>x</m> that occurs in the denominator.</p>
+				</note>
+
+				<note>
+					<title>Horizontal asymptotes</title>
+
+					<p>The horizontal line <m>y=L</m> is a <alert>horizontal asymptote</alert> of <m>y=f(x)</m> if either
+					<me>
+\lim_{x \to \infty} f(x) = L, \qquad \text{or} \qquad \lim_{x \to - \infty} f(x) = L.
+					</me>
+				</p>
+			</note>
+						
+				</subsection>
+
+			<references>
+																	<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/subsection-6.html">Section 1.5 of CPL1</url></biblio>
+																</references>
+					
+															</section>
+
+
+</chapter>
+

@@ -1,0 +1,590 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="differentiation">
+	<title>Differentiation</title>
+
+	<section xml:id="section-differentiation-derivative">
+		<title>The derivative of a function</title>
+		<introduction>
+			<p>In our overview of calculus, we realized that the derivative of a function was a fundamental concept: given the position function of an object, it ouputs its velocity function. Generally, it gives the instantaneous rate of change of a function. Geometrically, the derivative of a function at a point gives the slope of the tangent line to the graph of the function at that point.</p> 
+			<p>We have also seen that the derivative of a function is defined as a limit. Now that we know how to evaluate limits, we can go back to the concept of derivatives, and study it in more depth!</p>
+	</introduction>
+
+	<objectives>
+		<introduction><p>You should be able to:</p></introduction>
+		<ul>
+			<li>Explain why the derivative of a function is itself a function.</li>
+			<li>Calculate the derivative of simple functions (such as linear and quadratic polynomials, square root function, and simple rational functions) from the definition of the derivative of a function.</li>
+			<li>Sketch the graph of the derivative of a function from the graph of the function itself.</li>
+		</ul>
+	</objectives>
+
+	<subsection xml:id="subsection-differentiation-derivative-videos">
+		<title>Instructional video</title>
+		<video youtube="qdiI1fzv2r8"></video>
+	</subsection>
+
+	<subsection xml:id="subsection-differentiation-derivative-summary">
+		<title>Key concepts</title>
+
+		<note>
+			<title>The derivative of a function</title>
+			<p>The <term>derivative of a function <m>f(x)</m></term> is defined by
+			<me>
+				f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}.
+			</me>
+				We can calculate the derivative of any function directly from the definition, by evaluating the limit above.
+		</p>
+		</note>
+
+		<note>
+			<title>Notation</title>
+			<p>The following are equivalent notations for the derivative of a function <m>y=f(x)</m>:
+			<me>f'(x) = y' = \frac{dy}{dx} = \frac{df}{dx} = \frac{d}{dx} f(x).</me>
+		</p>
+	</note>
+
+	<note>
+		<title>Interpretation of the derivative</title>
+		<p>The value of <m>f'(x)</m> of <m>x=a</m> represents:</p>
+		<ul>
+			<li>The instantaneous rate of change of <m>f(x)</m> at <m>x=a</m> (instantaneous velocity if <m>f</m> is a position function);</li>
+			<li>The slope of the tangent line to the graph of <m>y=f(x)</m> at <m>(a, f(a))</m>.</li>
+		</ul>
+	</note>
+
+	<note>
+		<title>Higher derivatives</title>
+		<ul>
+			<li>The <term>second derivative</term> of <m>f</m> is denoted by <m>f''(x)</m> or <me> \frac{d^2 f}{dx^2}.</me> It is the derivative of <m>f'</m>, that is, the derivative of the derivative of <m>f</m>. For instance, if <m>f</m> is a position function, <m>f'</m> is the velocity function and <m>f''</m> is the acceleration function.</li>
+			<li>Similarly, the <term>third derivative</term> of <m>f</m> is denoted by <m>f'''(x)</m> or <me> \frac{d^3 f}{dx^3}.</me> Is it the derivative of <m>f''</m>.</li>
+			<li>In general, the <term><m>n</m>'th derivative</term> of <m>f</m> is denoted by <m>f^{(n)}(x)</m> or <me> \frac{d^n f}{dx^n}.</me> It is the derivative of <m>f^{(n-1)}</m>, that is, it is obtained from <m>f</m> by differentiating <m>n</m> times.
+		</li>
+	</ul>		
+	</note>
+
+</subsection>
+
+<references>
+	<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_def_deriv.html">Section 2.2 in CLP1</url></biblio>
+	<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/section-18.html">Section 2.3 in CLP1</url></biblio>
+	<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_higher_diff.html">Section 2.14 in CLP1</url></biblio>
+</references>
+
+
+
+	</section>
+
+	<section xml:id="section-differentiation-differentiability">
+		<title>Differentiability</title>
+
+		<introduction>
+			<p>In the previous section we reviewed that the derivative of a function is defined as a limit. But when we studied limits, we realized that sometimes limits do not exist. What happens if the limit in the definition of the derivative of a given function does not exist at a point? This is what we study in this section. Basically, a function <m>f(x)</m> is <q>differentiable</q> at a point <m>x=a</m> if the limit in the definition of its derivative <m>f'(a)</m> exists. Let us now study this in more detail!</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Explain and illustrate the definition of differentiability.</li>
+				<li>Apply the definition of differentiability to determine whether or not a function is differentiable at a point <m>a</m>.</li>
+				<li>Visually identify where functions are not differentiable (corners, discontinuities, vertical tangents), and explain why.</li>
+				<li>Relate the notions of differentiability and continuity.</li>
+			</ul>
+			</objectives>
+
+			<subsection xml:id="subsection-differentiation-differentiability-videos">
+				<title>Instructional video</title>
+				<p>There is no instructional video on this particular topic. It will be covered during the live lecture.</p>
+			</subsection>
+
+			<subsection xml:id="subsection-differentiation-differentiability-summary">
+				<title>Key concepts</title>
+				<note>
+					<title>Differentiability</title>
+					<p>A function <m>f</m> is <term>differentiable</term> at <m>x=a</m> if <m>f'(a)</m> exists (as a limit). It is differentiable on an open interval <m>(a,b)</m> if it is differentiable at every point in the interval.</p>
+				</note>
+
+				<note>
+					<title>Relation between continuity and differentiability</title>
+					<p>A function <m>f</m> that is not continuous at <m>x=a</m> is also not differentiable at <m>x=a</m>. Equivalently, a function <m>f</m> that is differentiable at <m>x=a</m> must be continuous at <m>x=a</m>.</p>
+					<p>The converse is <alert>not true</alert>: a function <m>f</m> that is continuous at <m>x=a</m> may not be differentiable at <m>x=a</m> (think of <m>f(x) = |x|</m> at <m>x=0</m>).</p>
+				</note>
+
+				<note>
+					<title>Where functions fail to be differentiable</title>
+					<p>A function can fail to be differentiable at <m>x=a</m> in three different ways:</p>
+					<ul>
+						<li>It is <alert>not continuous</alert> at <m>x=a</m>;</li>
+						<li>The left-sided limits and right-sided limits of the difference quotient are not the same, in which case <m>f</m> has a <alert>corner</alert> or a <alert>kink</alert> at <m>x=a</m>;</li>
+						<li>The limit of the difference quotient is infinite, in which case <m>f</m> has a <alert>vertical tangent</alert> at <m>x=a</m>.</li>
+					</ul>
+				</note>
+			</subsection>
+
+			<references>
+				<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/subsection-13.html">Section 2.2.3 in CLP1</url></biblio>
+			</references>
+		</section>
+
+	<section xml:id="section-differentiation-rules">
+		<title>Differentiation rules</title>
+
+		<introduction>
+			<p>Even though in principle we can calculate the derivative of any differentiable function from its definition as the limit of the difference quotient, in practice such limit calculations quickly become rather painful. We need to find a better way of calculating derivatives. This is what we study in this section and in the next few sections. We prove a number of rules, collectively called <q>differentiation rules</q>, which allow us to drastically simplify the calculation of derivatives of complicated functions. We prove these rules using the definition of the derivative as a limit: but once the rules are proven, we can use them directly to calculate derivatives of complicated functions.</p>
+			<p>We start in this section by studying the following foundational differentiation rules: the power rule, the constant multiple rule, the sum and difference rules, the product rule, and the quotient rule.</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Derive foundational rules of differentiation (such as power rule, constant multiple rule, sum rule, product rule, quotient rule) from the definition of the derivative of a function.</li>
+				<li>Recall foundational rules of differentiation (such as power rule, constant multiple rule, sum rule, product rule, quotient rule), and use them to calculate derivatives.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-differentiation-rules-videos">
+			<title>Instructional video</title>
+			<video youtube="jH3Jqz5-j4U"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-differentiation-rules-summary">
+			<title>Key concepts</title>
+			<note>
+				<title>Power rule</title>
+				<p>For any real number <m>a \in \mathbb{R}</m>, <me>\frac{d}{dx} \left( x^a \right) = a x^{a-1}.</me> Note that it follows from the power rule that the derivative of any constant <m>c</m> is always zero.</p>
+			</note>
+
+			<note>
+				<title>Constant multiple rule</title>
+				<p>For any constant <m>c</m> and differentiable function <m>f</m>, <me>\frac{d}{dx} \left( c f(x) \right) = c f'(x).</me></p>
+			</note>
+
+			<note>
+				<title>Sum and difference rules</title>
+				<p>For any two differentiable functions <m>f</m> and <m>g</m>, <me>\frac{d}{dx} \left( f(x) \pm g(x) \right) = f'(x) \pm g'(x).</me></p>
+			</note>
+
+			<note>
+				<title>Product rule</title>
+				<p>For any two differentiable functions <m>f</m> and <m>g</m>, <me>\frac{d}{dx} \left( f(x) g(x) \right)= f'(x) g(x) + f(x) g'(x).</me> Note that this is <alert>not</alert> equal to the product of the derivatives <m>f'(x) g'(x)</m>.</p>
+			</note>
+
+			<note>
+				<title>Quotient rule</title>
+				<p>For any two differentiable functions <m>f</m> and <m>g</m>, <me>\frac{d}{dx} \left( \frac{f(x)}{g(x)} \right) = \frac{f'(x) g(x) - f(x) g'(x)}{\left( g(x) \right)^2}.</me> Note that this is <alert>not</alert> equal to the quotient of the derivatives <me> \frac{f'(x)}{g'(x)}.</me> An easy way to remember the quotient rule is to sing the song:
+				<blockquote>
+low d-hi minus hi d-low, draw the line and square below!
+				</blockquote>
+					Finally, note that the quotient rule is actually a consequence of the product rule and the chain rule, as we will see shortly.</p>
+			</note>
+		</subsection>
+
+		<references>
+			<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/section-19.html">Section 2.4 in CLP1</url></biblio>
+			<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_proof_arith_deriv.html">Section 2.5 in CLP1</url></biblio>
+			<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/section-21.html">Section 2.6 in CLP1</url></biblio>
+		</references>
+
+	</section>
+
+	<section xml:id="section-differentiation-trig">
+		<title>Derivatives of trigonometric functions</title>
+
+		<introduction>
+			<p>In the previous section we proved a few foundational differentiation rules from the definition of the derivative. In this section we use the definition of the derivative and differentiation rules to calculate the derivatives of trigonometric functions. We encounter along the way a few interesting and non-trivial limits involving trigonometric functions.</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Determine the derivatives of the primary trigonometric functions, <m>\sin x</m> and <m>\cos x</m>, from the definition of derivatives, and recall the result.</li>
+				<li>Calculate the derivatives of other trigonometric functions using the derivatives of the primary trigonometric functions, the quotient rule and trigonometric identities.</li>
+				<li>Evaluate certain limits involving trigonometric functions, such as <m>\displaystyle \lim_{x \to 0} \frac{\sin x}{x}</m> and <m>\displaystyle \lim_{x \to 0} \frac{\cos x - 1}{x}</m>.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-differentiation-trig-videos">
+			<title>Instructional video</title>
+			<video youtube="DxG7qouILuw"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-differentiation-trig-summary">
+			<title>Key concepts</title>
+
+			<note>
+				<title>Useful trigonometric limits</title>
+				<md><mrow>\lim_{x \to 0} \frac{\sin x}{x} =\amp 1</mrow><mrow> \lim_{x \to 0} \frac{\cos x - 1}{x} =\amp 0.</mrow></md>
+				<p>The first one can be proved using the Squeeze Theorem; the second one then follows using trigonometric identities and limit laws.</p>
+			</note>
+
+			<note>
+				<title>Derivatives of trigonometric functions</title>
+				<md>
+					<mrow>\frac{d}{dx} \sin x =\amp \cos x,\amp \frac{d}{dx} \cos x =\amp - \sin x,</mrow>
+					<mrow>\frac{d}{dx} \tan x =\amp \sec^2 x,\amp \frac{d}{dx} \cot x =\amp - \csc^2 x,</mrow>
+					<mrow>\frac{d}{dx} \sec x =\amp \sec x \tan x,\amp \frac{d}{dx} \csc x =\amp - \csc x \cot x.</mrow>
+				</md>
+				<p>The first two can be proved from the definition of the derivative; the other ones then follow using the quotient rule.</p>
+			</note>
+		</subsection>
+
+		<references>
+			<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_diff_trig.html">Section 2.8 in CLP1</url></biblio>
+		</references>
+
+		</section>
+
+	<section xml:id="section-differentiation-chain">
+		<title>Chain rule</title>
+
+		<introduction>
+			<p>We now study another differentiation rule, known as the <q>chain rule</q>. It is useful to calculate the derivative of a <q>composite function</q>, namely a <q>function of a function</q>. For instance, if <m>f</m> and <m>g</m> are differentiable functions, then the chain rule can be used to calculate the derivative of the composite function <m>F(x) = f(g(x))</m>.</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Recall the statement of the chain rule and identify when it is required to calculate the derivative of function.</li>
+				<li>Apply the chain rule to calculate derivatives of functions.</li>
+				<li>Translate between different notations for the chain rule.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-differentiation-chain-videos">
+			<title>Instructional video</title>
+			<video youtube="sbew3V0nxpI"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-differentiation-chain-summary">
+			<title>Key concepts</title>
+			<note>
+				<title>The chain rule</title>
+				<p>Let <m>f</m> and <m>g</m> be two functions such that <m>g</m> is differentiable at <m>x</m> and <m>f</m> is differentiable at <m>g(x)</m>. Then the composite function <m>F = f \circ g </m> defined by <m>F(x) = f(g(x))</m> is differentiable at <m>x</m>, and its derivative is given by <me>F'(x) = f'(g(x)) \cdot g'(x).</me> This is known as the <term>chain rule</term>.</p>
+
+				<p>In Leibniz notation, if <m>y = f(u)</m> and <m>u = g(x)</m>, then the chain rule can be written as <me>\frac{dy}{dx} = \frac{dy}{du} \frac{du}{dx}.</me>
+				</p>
+
+				<p><alert>A tip:</alert> When using the chain rule, you work from the outside to the inside. You first differentiate the outer function <m>f</m> (evaluated at the inner function <m>g(x)</m> ) and then multiply by the derivative of the inner function.</p>
+			</note>
+
+			<note>
+				<title>Do we need the quotient rule?</title>
+				<p>We derived previously the quotient rule. But do we really need it? Instead of using the quotient rule, you can always use the product rule and the chain rule instead. Indeed, <me>\frac{d}{dx}\left( \frac{f(x)}{g(x)} \right) = \frac{d}{dx} \left( f(x) (g(x))^{-1} \right),</me> and then you can calculate the right-hand-side by using the product rule and the chain rule.</p>
+			</note>				
+		</subsection>
+
+		<references>
+			<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_chain_rule.html">Section 2.9 in CLP1</url></biblio>
+		</references>
+	</section>
+
+	<section xml:id="section-differentiation-implicit">
+		<title>Implict differentiation</title>
+
+		<introduction>
+			<p>So far we have mostly dealt by functions that are given <q>explicitly</q>, as <m>y = f(x)</m>. But sometimes functions are defined <q>implicitly</q>: this happens when a function <m>y = f(x)</m> is defined implicitly by a relation between <m>y</m> and <m>x</m> (which you may or may not be able to solve explicitly for <m>y</m>). We study such implicit functions in this section, and show how we can calculate their derivatives. The resulting process is known as <q>implicit differentiation</q>.</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Explain and illustrate the concept of implicit functions.</li>
+				<li>Use the method of implicit differentiation to calculate the derivative of implicit functions.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-differentiation-implicit-videos">
+			<title>Instructional video</title>
+			<video youtube="fL7_6DrZcc0"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-differentiation-implicit-summary">
+			<title>Key concepts</title>
+			<note>
+				<title>Implicit functions</title>
+				<p>Given a relation <me>H(x,y)=0,</me> we say that <m>f</m> is a function defined implicitly by this relation if <me>H(x, f(x) ) = 0</me> for all <m>x</m> in the domain of <m>f</m>.</p>
+
+				<p>A relation <m>H(x,y)=0</m> defines a curve in the <m>xy</m>-plane, which implicitly defines <m>y</m> as one or several functions of <m>x</m>.</p> 
+			</note>
+
+			<note>
+				<title>Implicit differentiation</title>
+				<p><term>Implicit differentiation</term> is the process of calculating the derivative of a function defined implicitly by a relation <m>H(x,y)=0</m>.</p>
+				<p> To calculate the derivative <m>y'</m> of an implicit function:</p>
+				<ol>
+					<li>Treat the variable <m>y</m> in the relation as an unknown but differentiable function of <m>x</m> (like <m>y=g(x)</m>), and differentiate both sides of the relation with respect to <m>x</m>, using the chain rule.</li>
+					<li>Collect the terms involving <m>y'</m> on one side of the equation and solve for <m>y'</m>.</li>
+				</ol>
+				<p>Note that this will generally give <m>y'</m> as a function of <m>x</m> and <m>y</m>, where <m>y</m> is understood as the function implicitly defined by the original relation.</p>
+			</note>			
+		</subsection>
+
+		<references>
+			<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/section-26.html">Section 2.11 in CLP1</url></biblio>
+		</references>
+	</section>
+
+	<section xml:id="section-differentiation-inverse">
+		<title>Inverse functions</title>
+
+		<introduction>
+			<p>In this section we review the concept of inverse functions, and use implicit differentiation to calculate the derivative of an inverse function. This will helpful to study exponentials, logarithms, and inverse trigonometric functions in the next few sections.</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Determine whether a given function has an inverse.</li>
+				<li>Relate the graph of a function and of its inverse.</li>
+				<li>Relate the domain and the range of a function and of its inverse.</li>
+				<li>Calculate explicitly the inverse of a function when possible.</li>
+				<li>Calculate the derivative of an inverse function using implicit differentiation.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-differentiation-inverse-videos">
+			<title>Instructional video</title>
+			<video youtube="I1Qjo_WMWqk"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-differentiation-inverse-summary">
+			<title>Key concepts</title>
+			<note>
+				<title>One-to-one functions</title>
+				<p>A function is <term>one-to-one</term> (or <term>injective</term>) if it never takes on the same value twice; that is, <me>f(x_1) \neq f(x_2) \qquad \text{whenever $x_1 \neq x_2$.}</me></p>
+
+				<p>Given the graph of a function, it is easy to see whether it is one-to-one: a function is one-to-one if no horizontal line intersects its graph more than once. This is sometimes known as the <term>horizontal line test</term>.</p>
+			</note>
+
+			<note>
+				<title>Inverse functions</title>
+				<p>Let <m>f</m> be a one-to-one function with domain <m>A</m> and range <m>B</m>. Then its <term>inverse function</term> <m>f^{-1}</m> has domain <m>B</m> and range <m>A</m> and is defined by <me>y = f(x) \qquad \text{if and only if} \qquad f^{-1}(y) = x.</me></p>
+
+				<p>The domain of <m>f</m> is the range of <m>f^{-1}</m>, while the range of <m>f</m> is the domain of <m>f^{-1}</m>.</p>
+
+				<p>Inverse functions satisfy:
+				<md><mrow>f^{-1}(f(x)) =\amp x \qquad \text{for $x$ in the domain of $f$,}</mrow>
+					<mrow>f(f^{-1}(x)) =\amp x \qquad \text{for $x$ in the domain of $f^{-1}$}.</mrow></md></p>
+
+			<p>The graph of <m>y=f^{-1}(x)</m> can be obtained by reflecting the graph of <m>y=f(x)</m> about the line <m>y=x</m>.</p>
+
+			<p>Note that <m>f^{-1}(x)</m> is not the same as the reciprocal <m>\displaystyle [f(x)]^{-1} = \frac{1}{f(x)}</m>.</p>
+		</note>
+
+		<note>
+			<title>How to calculate <m>f^{-1}</m> from <m>f</m></title>
+			<ol>
+				<li>Calculate the domain and the range of <m>f</m> (those will become the range and the domain of <m>f^{-1}</m>).</li>
+				<li>Check that <m>f</m> is a one-to-one function, or restrict its domain so that it is one-to-one on this restricted domain.</li>
+				<li>Write <m>y=f(x)</m>. Solve this equation for <m>x</m> in terms of <m>y</m> (if possible). This gives you the inverse function <m>x=f^{-1}(y)</m> as a function of <m>y</m>.</li>
+				<li>To express <m>f^{-1}</m> as a function of <m>x</m>, interchange <m>x</m> and <m>y</m>, so that you get <m>y=f^{-1}(x)</m>.</li>
+			</ol>
+		</note>
+
+		<note>
+			<title>The derivative of an inverse function</title>
+			<p>To calculate the derivative of an inverse function <m>y = f^{-1}(x)</m>, we use implicit differentiation. We know that:
+			<me>y = f^{-1}(x) \qquad \text{if and only if} \qquad x = f(y).</me>
+				We differentiate both sides of the relation <m>x = f(y)</m> with respect to <m>x</m>, treating <m>y</m> as an unknown but differentiable function of <m>x</m>. We get:
+				<me>1 = f'(y) \cdot \frac{dy}{dx}.</me>
+					We solve for <m>y'</m> to get
+					<me>y' = \frac{1}{f'(y)} = \frac{1}{f' (f^{-1}(x) )}.</me>
+				</p>
+		</note>
+				
+	</subsection>
+
+	<references>
+		<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_inverse_functions.html">Section 0.6 in CLP1</url></biblio>
+	</references>
+	</section>
+
+	<section xml:id="section-differentiation-exponentials">
+		<title>Exponentials and logarithms</title>
+
+		<introduction>
+			<p>We now introduce exponentials and logarithms. Using what we learned about inverse functions and implicit differentiation, we calculate their derivatives. We also study logarithmic differentiation, which is a fancy application of implicit differentiation.</p>
+		</introduction>
+
+		<objectives>
+			<introduction>You should be able to:</introduction>
+			<ul>
+				<li>Sketch the graphs of exponential and logarithmic functions, and recall their main properties.</li>
+				<li>Derive the derivative of exponential and logarithmic functions from the definition of derivatives, inverse functions and implicit differentiation.</li>
+				<li>Differentiate functions involving exponential and logarithmic functions.</li>
+				<li>Differentiate functions involving products, quotients or powers by using logarithms (logarithmic differentiation).</li>
+				<li>Find the number <m>e</m> as a limit.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-differentiation-exponentials-videos">
+			<title>Instructional video</title>
+			<video youtube="uE-xbwImv-o"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-differentiation-exponentials-summary">
+			<title>Key concepts</title>
+
+			<note>
+				<title>Exponential functions</title>
+
+				<p><term>Exponential functions</term> are functions of the form <m>f(x) = a^x</m> for some positive constant <m>a</m>. The domain of <m>f(x)=a^x</m>, for any <m>a</m>, is <m>\mathbb{R}</m>, while the range (for <m>a \neq 1</m>) is <m>(0,\infty)</m> (as <m>a^x</m> is always positive for any real number <m>x</m>).</p>
+
+				<p>For <m>a</m> and <m>b</m> positive numbers and <m>x</m> and <m>y</m> real numbers, exponential functions satisfy:</p>
+				<ul>
+					<li><m>a^{x+y} = a^x a^y</m>,</li>
+					<li><m>a^{x-y} = \frac{a^x}{a^y}</m>,</li>
+					<li><m>(a^x)^y = a^{x y}</m>,</li>
+					<li><m>(ab)^x = a^x b^x</m>.</li>
+				</ul>
+			</note>
+
+			<note>
+				<title>The natural exponential function</title>
+				<p>The base <m>e \simeq 2.71828</m> is such that the slope of the tangent line to <m>y=e^x</m> at <m>(0,1)</m> is exactly one. The function <m>f(x) = e^x</m> is so cool that is has its own name: it is called the <term>natural exponential function</term>.</p>
+			</note>
+
+			<note>
+				<title>Logarithmic funcctions</title>
+				<p>The <term>logarithmic function with base <m>a</m></term>, denoted by <m>f(x) = \log_a(x)</m>, is the inverse function of the exponential function <m>a^x</m>. That is, <me>x = a^y \qquad \text{if and only if} \qquad \log_a(x) = y.</me> The domain of logarithmic functions (for <m>a \neq 1</m>) is <m>(0,\infty)</m>, while the range is <m>\mathbb{R}</m> (as it is the inverse of the exponential function <m>a^x</m>, and so the domain and range are exchanged).</p>
+
+				<p>By definition of inverse functions, we have:
+					<md><mrow>\log_a(a^x) =\amp x \qquad \text{for }x \in \mathbb{R},</mrow>
+					<mrow>a^{\log_a(x)} =\amp x \qquad \text{for }x \in (0,\infty).</mrow>
+					</md>
+				</p>
+				<p>For <m>x</m> and <m>y</m> positive numbers, and <m>r</m> a real number, logarithmic functions satisfy:</p>
+				<ul>
+					<li><m>\log_a(xy) = \log_a(x) + \log_a(y)</m>,</li>
+					<li><m>\log_a\left( \frac{x}{y} \right) = \log_a(x) - \log_a(y)</m>,</li>
+					<li><m>\log_a\left(x^r \right) = r \log_a(x).</m></li>
+					</ul>
+				</note>
+
+				<note>
+					<title>The natural logarithm</title>
+
+					<p>Just as the natural exponential function <m>e^x</m> is very cool, so is its inverse. The logarithm with base <m>e</m> is called the <term>natural logarithm</term> and is denoted by <m>\ln(x) := \log_e(x)</m>.</p>
+				</note>
+
+				<note>
+					<title>Change of base formula</title>
+					<p>For any positive number <m>a \neq 1</m>, <me>\log_a(x) = \frac{\ln(x)}{\ln(a)}.</me></p>
+				</note>
+
+				<note>
+					<title>Derivatives of exponential and logarithmic functions</title>
+					<md>
+						<mrow>\frac{d}{d x}( e^x) =\amp e^x,</mrow>
+						<mrow>\frac{d}{d x} (a^x) =\amp a^x \ln(a),</mrow>
+						<mrow>\frac{d}{d x}( \ln(x)) =\amp \frac{1}{x},</mrow>
+						<mrow>\frac{d}{d x} (\log_a(x) )=\amp \frac{1}{x \ln(a)}.</mrow>
+					</md>
+				</note>
+
+				<note>
+					<title>Logarithmic differentiation</title>
+					<p>Suppose that you are given a function <m>y=f(x)</m>. The idea of logarithmic differentiation is to <q>take the logarithm and then differentiate</q>. More precisely, we first take the absolute value (as the argument of a logarithm must always be positive), and then take the natural logarithm on both sides of the relation to get <me>\ln|y| = \ln|f(x)| </me>.<footnote>Note that if the function <m>f(x)</m> is always positive, you can drop the absolute value.</footnote> We then use implicit differentiation, i.e. we differentiate both sides with respect to <m>x</m>, considering that <m>y</m> is an arbitrary function of <m>x</m>. We get <me>\frac{y'}{y} = \frac{d}{dx} \ln |f(x)|.</me> We then solve for <m>y'</m>, and substitute back <m>y = f(x)</m>, to get <me>y' = f(x) \frac{d}{dx} \ln |f(x)| .</me> We can get <m>y'</m> by evaluating the remaining derivative on the right-hand-side, for a specific choice of <m>f(x)</m>.</p>
+
+					<p>This method is useful when it is easier to evaluate the derivative of <m>\ln |f(x)|</m> than of <m>f(x)</m>: for instance, for functions <m>f(x)</m> such that both the base and the exponent depend on <m>x</m> (for instance, consider the function <m>f(x) = x^x</m> with <m>x>0</m>, in which case <m>\ln f(x)= \ln (x^x) = x \ln x</m>), or for functions <m>f(x)</m> that are complicated products or quotients of functions (in which case logarithmic differentiation is faster than product and quotient rules).</p>
+				</note>
+					
+			</subsection>
+
+
+	<references>
+		<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_exp_func.html">Section 2.7 in CLP1</url></biblio>
+		<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_diff_logs.html">Section 2.10 in CLP1</url></biblio>
+	</references>
+
+				
+
+	</section>
+
+	<section xml:id="section-differentiation-inverse-trig">
+		<title>Inverse trigonometric functions</title>
+
+
+		<introduction>
+			<p>Having studied the inverse functions to exponential functions, we now introduce the inverse functions to trigonometric functions, known as <q>inverse trigonometric functions</q>. Their definition requires restricting the domain of trigonometric functions, to make them one-to-one (so that their inverse functions can be defined unambiguously). We also study their derivatives, using implicit differentiation.</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Determine the domain, the range and the graph of inverse trigonometric functions.</li>
+				<li>Evaluate the value of inverse trigonometric functions at certain points.</li>
+				<li>Calculate the derivative of inverse trigonometric functions using implicit differentiation.</li>
+				<li>Simplify expressions involving trigonometric and inverse trigonometric functions.</li>
+			</ul>
+		</objectives>
+
+
+		<subsection xml:id="subsection-differentiation-inverse-trig-videos">
+			<title>Instructional video</title>
+			<video youtube="5EgndoksPcM"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-differentiation-inverse-trig-summary">
+			<title>Key concepts</title>
+
+			<note>
+				<title>Inverse trigonometric functions</title>
+	
+				<aside><p>We remark here that there is no universal convention for the choice of principal domain for <m>\sec x</m> and <m>\csc x</m> to define their inverse functions. For instance, in <url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_invTrig.html">Section 2.12 of CLP1</url>, a different choice is made (see Definition 2.12.4). The principal domain of <m>\sec x</m> is chosen to be <m>x \in [0,\pi/2) \cup (\pi/2,\pi]</m>, while the principal domain of <m>\csc x</m> is chosen to be <m>x \in [-\pi/2, 0) \cup (0, \pi/2]</m>. The domains of both inverse functions <m>\sec^{-1} y</m> and <m>\csc^{-1} y</m> remain <m>y \in (-\infty, -1] \cup [1,\infty)</m>.</p>
+
+				<p>Those choices may look simpler than ours, but there is a price to pay. With this choice of principal domains, the derivatives of the inverse secant and cosecant functions look a bit more complicated. Using implicit differentiation, we would then obtain:
+				<me>\frac{d}{dx} \sec^{-1} x = \frac{1}{|x| \sqrt{x^2-1}},</me>
+					and
+				<me> \frac{d}{dx} \csc^{-1} x = - \frac{1}{|x| \sqrt{x^2-1}}.</me>
+					(See Theorem 2.12.8 in CLP1.) Note the appearance of absolute values here, which are not present with our choice of conventions.</p>
+
+				<p>In the end, it does not matter which choice of convention is used to define the inverse secant and cosecant functions. But one must be consistent. In this course we will use the choice of conventions presented in the main text, which results in derivatives without absolute values.</p>
+			</aside>
+
+
+				<ul>
+				<li>Inverse sin function:
+					<md><mrow>y = \sin x \qquad \Leftrightarrow \qquad x = \sin^{-1}y \qquad \text{for}~\ \amp x \in [-\pi/2,\pi/2],</mrow><mrow>\amp y \in [-1,1].</mrow></md>
+				</li>
+				<li>Inverse cos function:
+				<md><mrow>y = \cos x \qquad \Leftrightarrow \qquad x = \cos^{-1}y \qquad \text{for}~ \amp x \in [0,\pi],</mrow><mrow>\amp y\in[-1,1].</mrow></md>
+				</li>
+				<li>Inverse tan function:
+				<md><mrow>y = \tan x \qquad \Leftrightarrow \qquad x = \tan^{-1}y \qquad \text{for}~\amp x \in (-\pi/2,\pi/2),</mrow><mrow>\amp y \in \mathbb{R}.</mrow></md>
+				</li>
+				<li>Inverse cotan function:
+				<md><mrow>y = \cot x \qquad \Leftrightarrow \qquad x = \cot^{-1}y \qquad \text{for}~\amp x \in (0,\pi),</mrow><mrow>\amp y \in \mathbb{R}.</mrow></md>
+				</li>
+				<li>Inverse sec function:
+				<md><mrow>y = \sec x \qquad \Leftrightarrow \qquad x = \sec^{-1}y \qquad \text{for} ~ \amp x \in  [0,\pi/2) \cup [\pi, 3\pi/2),</mrow><mrow>\amp y \in (-\infty, -1] \cup [1, \infty).</mrow></md>
+				</li>
+				<li>Inverse cosec function:
+				<md><mrow>y = \csc x \qquad \Leftrightarrow \qquad x = \csc^{-1}y \qquad \text{for}~\amp x \in  (0,\pi/2] \cup (\pi, 3\pi/2]</mrow><mrow>\amp y \in (-\infty, -1] \cup [1, \infty).</mrow></md>
+				</li>
+			</ul>
+
+
+
+			<p>Note that inverse trig functions are also denoted by <m>\arcsin(x)</m>, <m>\arccos(x)</m>, etc., which is often preferred. And, very importantly, remark that <me>\sin^{-1}(x) \neq \frac{1}{\sin(x)}\ !</me></p>
+			</note>
+
+			<note>
+				<title>Derivatives of inverse trigonometric functions</title>
+				<md><mrow>\frac{d}{dx} \sin^{-1}(x) =\amp \frac{1}{\sqrt{1-x^2}}, \amp\frac{d}{dx} \cos^{-1}(x) =\amp - \frac{1}{\sqrt{1-x^2}},</mrow>
+					<mrow>\frac{d}{dx} \tan^{-1}(x) =\amp \frac{1}{1+x^2}, \amp\frac{d}{dx} \cot^{-1}(x) =\amp - \frac{1}{1+x^2},</mrow>
+					<mrow>\frac{d}{dx} \sec^{-1}(x) =\amp \frac{1}{x \sqrt{x^2-1}}, \amp\frac{d}{dx} \csc^{-1}(x) =\amp - \frac{1}{x \sqrt{x^2-1}}.</mrow>
+				</md>
+			</note>
+		</subsection>
+
+
+	<references>
+		<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_invTrig.html">Section 2.12 in CLP1</url></biblio>
+	</references>	
+
+
+	</section>
+
+</chapter>
+

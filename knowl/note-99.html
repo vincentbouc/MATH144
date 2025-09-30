@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*       on 2020-11-19T13:12:09-07:00       *-->
+<!--*   A recent stable commit (2020-08-09):   *-->
+<!--* 98f21740783f166a773df4dc83cab5293ab63a4a *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<article class="note remark-like"><h6 xmlns:svg="http://www.w3.org/2000/svg" class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">7.5.1</span><span class="period">.</span><span class="space"> </span><span class="title">Newton's method.</span>
+</h6>
+<p xmlns:svg="http://www.w3.org/2000/svg">To find a root \(r\) of a differentiable function \(f(x)\) near an \(x\)-value of \(x_1\text{,}\) we apply <dfn class="terminology">Newton's Method</dfn>. The idea is to replace the function by its linearization at \(x_1\text{,}\) and then find the \(x\)-intercept \(x_2\) of the linearization, which is a first approximation of the root of \(f(x)\text{.}\) We then repeat the process at \(x_2\text{,}\) and so on, until we reach a desired numerical precision for the root of \(f(x)\text{.}\) More precisely:</p>
+<ol class="decimal">
+<li>First we calculate \(x_2\text{,}\) the \(x\)-intercept of the tangent line of \(f\) at \((x_1,f(x_1))\) (the linearization of \(f\) at \(x_1\)). We get<div xmlns:svg="http://www.w3.org/2000/svg" class="displaymath">
+\begin{equation*}
+x_2=x_1-\frac{f(x_1)}{f'(x_1)}.
+\end{equation*}
+</div>
+</li>
+<li>Then we find \(x_3\text{,}\) the \(x\)-intercept of the tangent line of \(f\) at \((x_2,f(x_2))\text{,}\) and get<div xmlns:svg="http://www.w3.org/2000/svg" class="displaymath">
+\begin{equation*}
+x_3=x_2-\frac{f(x_2)}{f'(x_2)}.
+\end{equation*}
+</div>
+</li>
+<li>We can repeat this process as many times as desired. At each step, the \(x\)-intercept of the tangent line of \(f\) at \((x_n, f(x_n))\) is given by<div xmlns:svg="http://www.w3.org/2000/svg" class="displaymath">
+\begin{equation*}
+x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}.
+\end{equation*}
+</div>
+</li>
+<li>If we want an answer valid for \(k\) decimal places, we stop the process when two successive values \(x_n\) and \(x_{n+1}\) have the exact same first \(k\) decimals. We conclude that \(x_{n+1}\) is then a root of \(f(x)\text{,}\) up to a precision of \(k&gt;\) decimal places.</li>
+</ol>
+<p xmlns:svg="http://www.w3.org/2000/svg">Note that Newton's method may sometimes converge very slowly. In fact, it can also fail, for a number of reasons, for instance if the starting point \(x_1\) is not chosen appropriately.</p></article><span class="incontext"><a href="section-app-newton.html#note-99">in-context</a></span>
+</body>
+</html>

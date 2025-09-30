@@ -1,0 +1,148 @@
+\hypertarget {x:book:notes}{}
+\contentsline {chapter}{Preface}{vi}{chapter*.1}%
+\contentsline {chapter}{\numberline {1}Review}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Algebra}{2}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}Things to know}{2}{subsection.1.1.1}%
+\contentsline {subsection}{\numberline {1.1.2}Review videos}{2}{subsection.1.1.2}%
+\contentsline {section}{\numberline {1.2}Functions}{3}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Things to know}{3}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Review videos}{4}{subsection.1.2.2}%
+\contentsline {section}{\numberline {1.3}Analytic geometry}{5}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Things to know}{5}{subsection.1.3.1}%
+\contentsline {section}{\numberline {1.4}Trigonometry}{6}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Things to know}{6}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Review videos}{7}{subsection.1.4.2}%
+\contentsline {chapter}{\numberline {2}A preview of calculus}{8}{chapter.2}%
+\contentsline {section}{\numberline {2.1}A preview of differential and integral calculus from kinematics}{8}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Instructional videos}{9}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Key concepts}{9}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}Further readings}{10}{subsection.2.1.3}%
+\contentsline {section}{\numberline {2.2}Tangent lines and derivatives}{10}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Instructional videos}{10}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Key concepts}{11}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}Further readings}{11}{subsection.2.2.3}%
+\contentsline {chapter}{\numberline {3}Limits}{12}{chapter.3}%
+\contentsline {section}{\numberline {3.1}An informal definition of limits}{12}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Instructional video}{12}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Key concepts}{13}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3}Further readings}{13}{subsection.3.1.3}%
+\contentsline {section}{\numberline {3.2}The formal definition of limits}{13}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Instructional video}{13}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Key concepts}{14}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}Further readings}{14}{subsection.3.2.3}%
+\contentsline {section}{\numberline {3.3}Infinite limits and vertical asymptotes}{14}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Instructional video}{14}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Key concepts}{15}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Further readings}{15}{subsection.3.3.3}%
+\contentsline {section}{\numberline {3.4}How to evaluate limits}{15}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Instructional video}{16}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Key concepts}{16}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}Further readings}{17}{subsection.3.4.3}%
+\contentsline {section}{\numberline {3.5}Continuity}{17}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Instructional video}{18}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Key concepts}{18}{subsection.3.5.2}%
+\contentsline {subsection}{\numberline {3.5.3}Further readings}{19}{subsection.3.5.3}%
+\contentsline {section}{\numberline {3.6}Limits at infinity and horizontal asymptotes}{19}{section.3.6}%
+\contentsline {subsection}{\numberline {3.6.1}Instructional video}{19}{subsection.3.6.1}%
+\contentsline {subsection}{\numberline {3.6.2}Key concepts}{19}{subsection.3.6.2}%
+\contentsline {subsection}{\numberline {3.6.3}Further readings}{20}{subsection.3.6.3}%
+\contentsline {chapter}{\numberline {4}Differentiation}{21}{chapter.4}%
+\contentsline {section}{\numberline {4.1}The derivative of a function}{21}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Instructional video}{21}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Key concepts}{22}{subsection.4.1.2}%
+\contentsline {subsection}{\numberline {4.1.3}Further readings}{22}{subsection.4.1.3}%
+\contentsline {section}{\numberline {4.2}Differentiability}{22}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Instructional video}{23}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Key concepts}{23}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}Further readings}{23}{subsection.4.2.3}%
+\contentsline {section}{\numberline {4.3}Differentiation rules}{23}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Instructional video}{24}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Key concepts}{24}{subsection.4.3.2}%
+\contentsline {subsection}{\numberline {4.3.3}Further readings}{25}{subsection.4.3.3}%
+\contentsline {section}{\numberline {4.4}Derivatives of trigonometric functions}{25}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Instructional video}{25}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Key concepts}{26}{subsection.4.4.2}%
+\contentsline {subsection}{\numberline {4.4.3}Further readings}{26}{subsection.4.4.3}%
+\contentsline {section}{\numberline {4.5}Chain rule}{26}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Instructional video}{26}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}Key concepts}{27}{subsection.4.5.2}%
+\contentsline {subsection}{\numberline {4.5.3}Further readings}{27}{subsection.4.5.3}%
+\contentsline {section}{\numberline {4.6}Implict differentiation}{27}{section.4.6}%
+\contentsline {subsection}{\numberline {4.6.1}Instructional video}{28}{subsection.4.6.1}%
+\contentsline {subsection}{\numberline {4.6.2}Key concepts}{28}{subsection.4.6.2}%
+\contentsline {subsection}{\numberline {4.6.3}Further readings}{28}{subsection.4.6.3}%
+\contentsline {section}{\numberline {4.7}Inverse functions}{28}{section.4.7}%
+\contentsline {subsection}{\numberline {4.7.1}Instructional video}{29}{subsection.4.7.1}%
+\contentsline {subsection}{\numberline {4.7.2}Key concepts}{29}{subsection.4.7.2}%
+\contentsline {subsection}{\numberline {4.7.3}Further readings}{30}{subsection.4.7.3}%
+\contentsline {section}{\numberline {4.8}Exponentials and logarithms}{30}{section.4.8}%
+\contentsline {subsection}{\numberline {4.8.1}Instructional video}{31}{subsection.4.8.1}%
+\contentsline {subsection}{\numberline {4.8.2}Key concepts}{31}{subsection.4.8.2}%
+\contentsline {subsection}{\numberline {4.8.3}Further readings}{32}{subsection.4.8.3}%
+\contentsline {section}{\numberline {4.9}Inverse trigonometric functions}{33}{section.4.9}%
+\contentsline {subsection}{\numberline {4.9.1}Instructional video}{33}{subsection.4.9.1}%
+\contentsline {subsection}{\numberline {4.9.2}Key concepts}{33}{subsection.4.9.2}%
+\contentsline {subsection}{\numberline {4.9.3}Further readings}{35}{subsection.4.9.3}%
+\contentsline {chapter}{\numberline {5}Integration}{36}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Antiderivatives and indefinite integrals}{36}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}Instructional video}{37}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}Key concepts}{37}{subsection.5.1.2}%
+\contentsline {subsection}{\numberline {5.1.3}Further readings}{38}{subsection.5.1.3}%
+\contentsline {section}{\numberline {5.2}Area, displacement and Riemann sums}{38}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Instructional video}{39}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Key concepts}{39}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}Further readings}{40}{subsection.5.2.3}%
+\contentsline {section}{\numberline {5.3}Definite integrals}{40}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Instructional video}{40}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Key concepts}{41}{subsection.5.3.2}%
+\contentsline {subsection}{\numberline {5.3.3}Further readings}{42}{subsection.5.3.3}%
+\contentsline {section}{\numberline {5.4}The Fundamental Theorem of Calculus}{42}{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}Instructional video}{43}{subsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.4.2}Key concepts}{43}{subsection.5.4.2}%
+\contentsline {subsection}{\numberline {5.4.3}Further readings}{43}{subsection.5.4.3}%
+\contentsline {section}{\numberline {5.5}Substitution}{44}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}Instructional video}{44}{subsection.5.5.1}%
+\contentsline {subsection}{\numberline {5.5.2}Key concepts}{44}{subsection.5.5.2}%
+\contentsline {subsection}{\numberline {5.5.3}Further readings}{45}{subsection.5.5.3}%
+\contentsline {section}{\numberline {5.6}Areas between curves}{45}{section.5.6}%
+\contentsline {subsection}{\numberline {5.6.1}Instructional video}{46}{subsection.5.6.1}%
+\contentsline {subsection}{\numberline {5.6.2}Key concepts}{46}{subsection.5.6.2}%
+\contentsline {subsection}{\numberline {5.6.3}Further readings}{47}{subsection.5.6.3}%
+\contentsline {chapter}{\numberline {6}Functions and curves}{48}{chapter.6}%
+\contentsline {section}{\numberline {6.1}The Intermediate Value Theorem}{48}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Instructional video}{48}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}Key concepts}{48}{subsection.6.1.2}%
+\contentsline {subsection}{\numberline {6.1.3}Further readings}{49}{subsection.6.1.3}%
+\contentsline {section}{\numberline {6.2}The Mean Value Theorem}{49}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Instructional video}{49}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}Key concepts}{50}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {6.2.3}Further readings}{50}{subsection.6.2.3}%
+\contentsline {section}{\numberline {6.3}Maxima and minima}{50}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}Instructional video}{51}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}Key concepts}{51}{subsection.6.3.2}%
+\contentsline {subsection}{\numberline {6.3.3}Further readings}{52}{subsection.6.3.3}%
+\contentsline {section}{\numberline {6.4}Curve sketching}{52}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Instructional videos}{52}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Key concepts}{53}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}Further readings}{54}{subsection.6.4.3}%
+\contentsline {chapter}{\numberline {7}Applications of differentiation}{55}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Related rates}{55}{section.7.1}%
+\contentsline {subsection}{\numberline {7.1.1}Instructional video}{55}{subsection.7.1.1}%
+\contentsline {subsection}{\numberline {7.1.2}Key concepts}{55}{subsection.7.1.2}%
+\contentsline {subsection}{\numberline {7.1.3}Further readings}{56}{subsection.7.1.3}%
+\contentsline {section}{\numberline {7.2}Optimization}{56}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}Instructional video}{56}{subsection.7.2.1}%
+\contentsline {subsection}{\numberline {7.2.2}Key concepts}{56}{subsection.7.2.2}%
+\contentsline {subsection}{\numberline {7.2.3}Further readings}{57}{subsection.7.2.3}%
+\contentsline {section}{\numberline {7.3}Linear approximation}{57}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Instructional video}{57}{subsection.7.3.1}%
+\contentsline {subsection}{\numberline {7.3.2}Key concepts}{58}{subsection.7.3.2}%
+\contentsline {subsection}{\numberline {7.3.3}Further readings}{58}{subsection.7.3.3}%
+\contentsline {section}{\numberline {7.4}Taylor polynomials}{58}{section.7.4}%
+\contentsline {subsection}{\numberline {7.4.1}Instructional video}{59}{subsection.7.4.1}%
+\contentsline {subsection}{\numberline {7.4.2}Key concepts}{59}{subsection.7.4.2}%
+\contentsline {subsection}{\numberline {7.4.3}Further readings}{59}{subsection.7.4.3}%
+\contentsline {section}{\numberline {7.5}Newton's method}{60}{section.7.5}%
+\contentsline {subsection}{\numberline {7.5.1}Instructional video}{60}{subsection.7.5.1}%
+\contentsline {subsection}{\numberline {7.5.2}Key concepts}{60}{subsection.7.5.2}%
+\contentsfinish 

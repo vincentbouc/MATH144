@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="integration">
+	<title>Integration</title>
+
+	<section xml:id="section-integration-antiderivative">
+		<title>Antiderivatives and indefinite integrals</title>
+
+		<introduction>
+			<p>We are now masters of differentiation. Given a function, we know how to calculate its derivative. Great! But what about the inverse process? Suppose that you are given a function <m>f(x)</m>: what other functions <m>F(x)</m> are such that their derivatives <m>F'(x)</m> are equal to the original function <m>f(x)</m>? From the point of view of kinematics: suppose that you know the velocity function of an object, can you determine its position function? From the point of view of geometry: suppose that you know the slope of the tangent lines to the graph of a function at all points, can you determine what the original function is?<fn>The answer to these last two questions is: almost. As we will see, you would also need one more piece information to answer unambiguously these questions: either the position of the object at a certain time, or the coordinates of a point that the graph of the function passes through. This would unambiguously fix the appropriate antiderivative, or, in other words, fix the <q>constant of integration</q>, as we will see.</fn></p>
+
+			<p>This is the idea behind integration. In this section we take the first steps. We define the concept of <q>antiderivatives</q>: an antiderivative of a function <m>f</m> is another function <m>F</m> such that its derivative is equal to the original function <m>f</m>. We also introduce the idea of <q>indefinite integral</q>, denoted by <m>\displaystyle \int f(x)\ dx</m>, which represents the most general antiderivative of a function <m>f</m>.</p>
+		</introduction>
+
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Explain the meaning of an antiderivative and an indefinite integral.</li>
+				<li>Use correct notation for antiderivatives and indefinite integrals.</li>
+				<li>Recall the antiderivatives of elementary functions.</li>
+				<li>Evaluate indefinite integrals of simple functions.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-antiderivatives-videos">
+			<title>Instructional video</title>
+			<video youtube="5-xjQZdYmus"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-antiderivatives-summary">
+			<title>Key concepts</title>
+
+			<note>
+				<title>Antiderivatives</title>
+				<p>A function <m>F</m> is called an <term>antiderivative of <m>f</m> on an interval <m>I</m></term> if <m>F'(x) = f(x)</m> for all <m>x \in I</m>.</p>
+
+				<p>If <m>F</m> is an antiderivative of <m>f</m> on <m>I</m>, then the most general antiderivative of <m>f</m> on <m>I</m> is <me>F(x) + C,</me> where <m>C \in \mathbb{R}</m> is an arbitrary constant.</p>
+			</note>
+
+			<note>
+				<title>Indefinite integrals</title>
+				<p>We use the notation <me>\int f(x)\ dx = F(x) + C</me> to denote the most general antiderivative of <m>f</m>; this expression is called the <term>indefinite integral of <m>f</m></term>. </p>
+				<p>The notation <m>\displaystyle \int f(x) \ dx</m> means <q>finding the general antiderivative of <m>f(x)</m>,</q> just as <m>\displaystyle \frac{d}{dx} f(x)</m> means <q>finding the derivative of <m>f(x)</m>.</q></p>
+			</note>
+
+			<note>
+				<title>Table of indefinite integrals</title>
+				<p>First, we note the following two important properties of indefinite integrals:</p>
+				<md>
+					<mrow>\int c\ f(x)\ dx =\amp c \int f(x)\ dx \qquad \text{for $c$ a constant},</mrow>
+					<mrow>\int \left(f(x) + g(x) \right)\ dx =\amp \int f(x)\ dx + \int g(x)\ dx. </mrow>
+				</md>
+				<p>Next, we list below a few well known indefinite integrals. These formulae can be verified by differentiating the right-hand-side and obtaining the integrand on the left-hand-side (the thing inside the indefinite integral, without the <m>dx</m>).</p>
+				<md>
+					<mrow>\int x^n\ dx =\amp \frac{1}{n+1} x^{n+1} + C \quad (n \neq -1)</mrow>
+					<mrow>\int \frac{1}{x}\ dx =\amp \ln|x| + C</mrow>
+					<mrow>\int e^x\ dx =\amp e^x + C</mrow>
+					<mrow>\int a^x\ dx =\amp \frac{a^x}{\ln(a)} + C</mrow>
+					<mrow>\int \sin x\ dx=\amp -\cos x+ C</mrow>
+					<mrow>\int \cos x\ dx =\amp \sin x + C</mrow>
+					<mrow>\int \sec^2 x\ dx =\amp \tan x + C</mrow>
+					<mrow>\int \csc^2 x \ dx =\amp - \cot x+ C</mrow>
+					<mrow>\int \sec x \tan x \ dx =\amp \sec x + C</mrow>
+					<mrow>\int \csc x \cot x \ dx =\amp - \csc x + C</mrow>
+					<mrow>\int \frac{1}{x^2+1}\ dx =\amp \tan^{-1} x + C</mrow>
+					<mrow>\int \frac{1}{\sqrt{1-x^2}}\ dx =\amp \sin^{-1} x + C</mrow>
+					<mrow>\int \frac{1}{x \sqrt{x^2-1}}\ dx =\amp \sec^{-1} x + C</mrow>
+				</md>
+			</note>
+		</subsection>
+
+		<references>
+			<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_antidiff.html">Section 4.1 in CLP1</url></biblio>
+		</references>
+
+				
+	</section>
+
+	<section xml:id="section-integration-riemann">
+		<title>Area, displacement and Riemann sums</title>
+		<introduction><p>We now go back to the beginning. In our preview of calculus (<xref ref="section-preview" />), we saw that we can estimate the area under a curve by replacing it with a finite number of rectangles of appropriate heights and widths. In this section we study this approach more rigourously; it gives rise to the concept of <q>Riemann sums</q>. We introduce the <q>summation notation</q>, study some of its properties, and use it to calculate a few simple Riemann sums. We also explore how taking the limit of a Riemann sum where the number of rectangles becomes infinite (in which case their widths go to zero) gives rise to a precise definition of the area under a curve.</p></introduction>
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Describe and illustrate how to approximate the area under a curve using approximating rectangles and a Riemann sum.</li>
+				<li>Construct a Riemann sum to approximate the area under the curve of a given function over a given interval <m>[a,b]</m> using <m>n</m> subintervals, with either left endpoints, right endpoints, or mid endpoints.</li>
+				<li>Calculate the value of a Riemann sum for a given function over a given interval for a given value of <m>n</m>.</li>
+				<li>Describe the limit process that arises in the calculation of the precise area under a curve using Riemann sums.</li>
+				<li>Calculate the area under a curve using limits of Riemann sums.</li>
+				<li>Evaluate simple finite sums using the summation notation.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-riemann-videos">
+			<title>Instructional video</title>
+			<video youtube="FffzDjY8Hiw"></video>
+		</subsection>
+
+
+		<subsection xml:id="subsection-riemann-summary">
+			<title>Key concepts</title>
+
+			<note><title>Summation notation</title>
+
+				<p>For <m>\{a_i\}</m> a set of numbers indexed by the integers, and for integers <m>k\leq n</m> we have
+				<me>\sum_{i=k}^{n}a_i=a_{k}+a_{{k+1}}+\dots+a_{{n-1}}+a_{n}.</me></p>
+			</note>
+
+			<note><title>Properties of sums</title>
+			<p><me>\sum_{i=k}^{n}c a_i=c \sum_{i=k}^{n}a_i,  \qquad\qquad   \sum_{i=k}^{n}(a_i\pm b_i)=\sum_{i=k}^{n}a_i\pm \sum_{i=k}^{n}b_i,</me>
+					and for any integer <m>k</m> with <m>a \lt k \lt b</m>,
+					<me>\sum_{i=a}^{b}c_i=\sum_{i=a}^{k}c_i + \sum_{i=k+1}^{b}c_i.</me></p>
+			</note>
+
+			<note><title>Four useful finite sums</title>
+				<md><mrow>\sum_{i=1}^{n}1\amp =n,\amp \sum_{i=1}^{n}i^2 \amp=\dfrac{n(n+1)(2n+1)}{6},</mrow>
+					<mrow>\sum_{i=1}^{n}i \amp=\dfrac{n(n+1)}{2}, \amp \sum_{i=1}^{n}i^3\amp=\left(\dfrac{n(n+1)}{2}\right)^2.</mrow>
+				</md>
+			</note>
+
+			<note><title>Riemann sums</title>
+				<p>For <m>f(x)\geq 0</m> on the interval <m>[a,b]</m>, to calculate the approximate area bounded by <m>y=f(x)</m>, <m>y=0</m>, <m>x=a</m> and <m>x=b</m> using <m>n</m> intervals of equal width and the right endpoints of each interval we define the Riemann sum:
+				<me>R_n=\sum_{i=1}^{n}\Delta x\cdot f(a+i\Delta x),\qquad\text{ where }\,\,\Delta x=(b-a)/n.</me></p>
+
+			<p>When <m>n</m> is increased the number of rectangles used is increased and the approximation is improved. </p>
+			</note>
+
+			<note><title>Right endpoints, left endpoints, and mid endpoints</title>
+				<p>This is the Riemann sum for <q>right endpoints</q>, meaning that the rectangles approximating the area under the curve have heights <m>f(x_i)</m> with <m>x_i</m> corresponding to the right endpoints of the rectangles. We can also define similarly Riemann sums <m>L_n</m> for <q>left endpoints</q>, and <m>M_n</m> for <q>mid endpoints</q>.</p></note>
+
+			<note><title>Limit of infinite number of rectangles of zero width</title>
+				<p>If we let <m>n \to \infty</m>, in whic case <m>\Delta x \to 0</m>, then the limit of all the Riemann sums <m>R_n</m>, <m>L_n</m>, and <m>M_n</m> (right endpoint, left endpoint, and mid endpoint) are all equal:
+				<me>
+A = \lim_{n \to \infty} R_n = \lim_{n \to \infty} L_n = \lim_{n \to \infty} M_n.
+				</me>
+					This limit defines the <alert>exact area under the curve</alert> <m>A</m> .</p></note>
+
+			<note><title>Interpretation in kinematics</title>
+				<p>If <m>f(t) \geq 0</m> is a velocity function then the Riemann sum <m>R_n</m> (or <m>L_n</m> or <m>M_n</m>) can be used to approximate the distance traveled during the interval of time from <m>t=a</m> to <m>t=b</m>, and <m>\displaystyle \lim_{n \to \infty} R_n</m> becomes the exact distance traveled.</p></note>
+		</subsection>
+
+		<references>
+			<biblio><url href="http://www.math.ubc.ca/~CLP/CLP2/clp_2_ic/sec_intdef.html">Section 1.1 in CLP2</url></biblio>
+		</references>
+
+	</section>
+
+	<section xml:id="section-integration-definite">
+		<title>Definite integrals</title>
+
+		<introduction>
+			<p>We now study in more detail the limit of Riemann sums as the number of rectangles go to infinity. The result is known as a <q>definite integral</q>. We introduce appropriate notation for definite integrals, and study their properties. In particular, we clarify the relation between the definite integral and the area under the curve in the case where the function <m>f(x)</m> is not necessarily positive.</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Use correct notation for the definite integral and the limit process to represent the area under a curve.</li>
+				<li>Calculate the value of a definite integral using an appropriate limit of a Riemann sum.</li>
+				<li>Calculate the value of a definite integral using the interpretation of the definite integral as a net area and the properties of the definite integral.</li>
+				<li>Generate and/or explain properties of the definite integral based on the interpretation of the definite integral as a net area (example: the integral of an odd function over an interval that is symmetric about the origin is zero).</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-definite-videos">
+			<title>Instructional video</title>
+			<video youtube="rJ3JX5V8Z24"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-definite-summary">
+			<title>Key concepts</title>
+
+			<note>
+				<title>Definite integrals</title>
+				<p>Let <m>f(x)</m> be a function defined for <m>x \in [a,b]</m>. We divide the interval <m>[a,b]</m> into <m>n</m> subintervals of equal width <m>\Delta x = \frac{b-a}{n}</m>. We let <m>x_0=a</m>, <m>x_1 = a + \Delta x, \ldots, x_n = b</m> be the right endpoints of these intervals. The Riemann sum <m>R_n</m> is defined by <me>R_n = \sum_{i=1}^n f(x_i) \Delta x. </me> The <term>definite integral of <m>f</m> from <m>a</m> to <m>b</m></term>, denoted by <m>\int_a^b f(x)\ dx</m>, is the <m>n\to \infty</m> limit of <m>R_n</m>:
+				<me>
+\int_a^b f(x) \ dx = \lim_{n \to \infty}  \sum_{i=1}^n  f(x_i) \Delta x, \qquad \text{with $\Delta x = \frac{b-a}{n}$ and $x_i = a + i \Delta x$},</me>
+provided that the limit exists. If it exists, we say that <m>f</m> is <term>integrable</term> on <m>[a,b]</m>.</p>
+
+	<p>In the definition above we used the right-point rule to write down the Riemann sum <m>R_n</m>. But in fact we can use any point <m>x_i^* \in [x_{i-1},x_i]</m> in the subintervals to define the Riemann sum:
+	<me>
+S_n = \sum_{i=1}^n \Delta x f(x_i^*).
+	</me>
+		The definite integral is still obtained as the <m>n\to \infty</m> limit of <m>S_n</m>, and it is equal to the definition above, regardless of the choice of <m>x_i^*</m>.</p>
+
+	<p>In the notation <m>\int_a^b f(x)\ dx</m>, <m>f(x)</m> is called the <term>integrand</term>, and <m>a</m> and <m>b</m> are called the <term>limits of integration</term>: <m>a</m> is the <term>lower limit</term> while <m>b</m> is the <term>upper limit</term>.</p>
+
+	<p>Note: the definite integral <m>\int_a^b f(x)\ dx</m> is a number; it is not a function of <m>x</m>.</p>
+			</note>
+
+			<note><title>Integrable functions</title>
+				<p>Many functions are integrable. More precisely, if <m>f</m> is continuous on <m>[a,b]</m>, or if <m>f</m> has only a finite number of jump discontinuities on <m>[a,b]</m>, then it is integrable on <m>[a,b]</m>.</p>
+			</note>
+
+			<note><title>Definite integrals and areas</title>
+				<p>If <m>f(x) \geq 0</m> on <m>[a,b]</m>, then <m>\int_a^b f(x)\ dx</m> calculates the area bounded by <m>y=f(x)</m>, <m>y=0</m>, <m>x=a</m> and <m>x=b</m>.</p>
+				<p>If <m>f(x) \leq 0</m> on <m>[a,b]</m>, then <m>\int_a^b f(x)\ dx</m> calculates minus the area bounded by <m>y=f(x)</m>, <m>y=0</m>, <m>x=a</m> and <m>x=b</m>.</p>
+				<p>In general, if <m>f(x)</m> is partly positive and partly negative over <m>[a,b]</m>, then <m>\int_a^b f(x)\ dx</m> calculates the <term>net area</term>, which is the area above the <m>x</m>-axis minus the area below the <m>x</m>-axis.</p>
+				<p>Accordingly, the <term>true area</term> (as opposed to the net area) between <m>y=f(x)</m>, <m>y=0</m>, <m>x=a</m> and <m>x=b</m> is given by <me>A = \int_a^b |f(x)|\ dx.</me>
+				</p>
+			</note>
+
+			<note><title>Properties of definite integrals</title>
+				<p>Many properties of definite integrals can be proved from the geometric interpretation:</p>
+				<ol>
+					<li><m>\displaystyle \int_a^b f(x)\ dx = - \int_b^a f(x) \ dx</m>,</li>
+					<li><m>\displaystyle\int_a^a f(x)\ dx = 0</m>,</li>
+					<li><m>\displaystyle\int_a^b c\ f(x)\ dx = c \int_a^b f(x)\ dx</m>,</li>
+					<li><m>\displaystyle\int_a^b \left( f(x) \pm g(x) \right)\ dx = \int_a^b f(x)\ dx \pm \int_a^b g(x)\ dx</m>,</li>
+					<li><m>\displaystyle \int_a^b dx = b-a</m>,</li>
+					<li><m>\displaystyle\int_a^b f(x)\ dx = \int_a^c f(x)\ dx + \int_c^b f(x)\ dx</m>,</li>
+					<li>If <m>f(x)</m> is even, then <m>\displaystyle \int_{-a}^a f(x)\ dx = 2 \int_0^a f(x)\ dx</m>,</li>
+					<li>If <m>f(x)</m> is odd, then <m>\displaystyle \int_{-a}^a f(x)\ dx = 0</m>,</li>
+					<li>If <m>f(x) \geq 0</m> for <m>x\in [a,b]</m>, then <m>\displaystyle\int_a^b f(x)\ dx \geq 0</m>,</li>
+					<li>If <m>f(x) \geq g(x)</m> for <m>x \in [a,b]</m>, then <m>\displaystyle\int_a^b f(x)\ dx \geq \int_a^b g(x)\ dx</m>,</li>
+					<li>If <m>m \leq f(x) \leq M</m> for <m>x \in [a,b]</m>, then <me>m (b-a) \leq \int_a^b f(x)\ dx \leq M(b-a),</me></li>
+					<li><me>\left| \int_a^b f(x) \ dx \right| \leq \int_a^b \left| f(x) \right|\ dx.</me></li>
+				</ol>
+			</note>
+		</subsection>
+
+		<references>
+			<biblio><url href="http://www.math.ubc.ca/~CLP/CLP2/clp_2_ic/sec_intdef.html">Section 1.1 in CLP2</url></biblio>
+			<biblio><url href="http://www.math.ubc.ca/~CLP/CLP2/clp_2_ic/sec_def_int.html">Section 1.2 in CLP2</url></biblio>
+		</references>
+
+
+	</section>
+
+	<section xml:id="section-integration-FTC">
+		<title> The Fundamental Theorem of Calculus</title>
+
+	<introduction>
+		<p>We are now getting into the truly amazing core of calculus. We mentioned a number of times that <q>differentiation and integration are inverse processes</q>. But what does this mean precisely? This is the meat of the Fundamental Theorem of Calculus.</p>
+
+		<p>In fact, in previous sections, we used pretty much the same symbol, <m>\displaystyle \int</m>, to first denote the indefinite integral of a function (which is its most general antiderivative - this was the symbol without limits of integration), and second the definite integral of a function (which is the limit of a Riemann sum - this was the symbol with limits of integration). A priori, those are two very different concepts. Why do we use the same symbol for both? This is because they are very intimately related: it turns out that we can evaluate definite integrals in terms of arbitrary antiderivatives. Again, this is encapsulated into the all-important Fundamental Theorem of Calculus. So let's dive right into it!</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>State the Fundamental Theorem of Calculus (FTC).</li>
+				<li>Sketch the main lines of the proof of the FTC.</li>
+				<li>Explain in which sense the FTC is saying that differentiation and integration are inverse processes.</li>
+				<li>Use the FTC Part 1, in conjunction with the chain rule and properties of definite integrals, to evaluate the derivatives of functions presented as integrals.</li>
+				<li>Use the FTC Part 2 to evaluate integrals in terms of antiderivatives.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-FTC-videos">
+			<title>Instructional video</title>
+			<video youtube="C7Z_wET0blY"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-FTC-summary">
+			<title>Key concepts</title>
+
+			<note><title>The Fundamental Theorem of Calculus (FTC)</title>
+				<p>Let <m>f(x)</m> be a continuous function on <m>[a,b]</m>. Then:</p>
+				<ol>
+					<li> If <m>\displaystyle g(x) =  \int_a^x f(t)\ dt</m>, for <m>a \leq x \leq b</m>, then <m>g'(x) = f(x)</m>;</li>
+					<li><m>\displaystyle \int_a^b f(x)\ dx = F(b) - F(a)</m>, where <m>F</m> is an arbitrary antiderivative of <m>f</m>.</li>
+				</ol>
+				<p>The FTC gives a precise meaning to the statement that integration and differentiation are inverse processes.</p>
+			</note>
+
+			<note><title>Some uses of the FTC</title>
+				<ol>
+					<li>The FTC part 1 can be used to evaluate derivatives of functions that are given in integral form. Note that in part 1 above, <m>g(x)</m> is a function of <m>x</m>, not of the dummy variable <m>t</m> that is integrated over.</li>
+					<li>The FTC part 2 can be used to evaluate definite integrals, by first finding an antiderivative of the integrand.</li>
+				</ol>
+			</note>
+		</subsection>
+
+	<references>
+			<biblio><url href="http://www.math.ubc.ca/~CLP/CLP2/clp_2_ic/sec_fundamental.html">Section 1.3 in CLP2</url></biblio>
+				</references>
+
+	</section>
+
+	<section xml:id="section-integration-substitution">
+		<title>Substitution</title>
+
+	<introduction>
+		<p>Now the we understand a bit more about integration, we can start addressing the problem of evaluating integrals. Using the Fundamental Theorem of Calculus, we know that to evaluate definite integrals, we need to find an antiderivative of the integrand. But finding antiderivatives is not always obvious. In fact, it is a highly non-trivial problem in general; finding an antiderivative of a function is much more difficult than finding the derivative of a function, as the former is not algorithmic, while the latter is. To find the derivative of a function, you just need to apply repeatedly differentiation rules; but there is no precise recipe that I can give you to find antiderivatives of functions in general.</p>
+
+		<p>However, all is not lost. There is a number of techniques that we can develop to help find antiderivatives of complicated functions. In this section we explore our first technique of integration, known as <q>substitution</q>. Other techniques of integration will be covered in MATH 146. Note that substitution is by far the most useful technique of integration: one that you will use over and over again in your mathematical life.</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Evaluate indefinite integrals using substitution.</li>
+				<li>Evaluate definite integrals using substitution and the Fundamental Theorem of Calculus.</li>
+				<li>Explain in what sense substitution undoes the chain rule.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-substitution-videos">
+			<title>Instructional video</title>
+			<video youtube="vZbBbNyYfbg"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-substitution-summary">
+			<title>Key concepts</title>
+
+			<note><title>The substitution rule</title>
+				<p>If <m>u=g(x)</m> is a differentiable function and <m>f(x)</m> is continuous over the range of <m>g(x)</m>, then <me>\int f(g(x)) g'(x)\ dx = \int f(u)\ du.</me> In other words, the substitution <m>u=g(x)</m>, with <m>du = g'(x) dx</m>, <q>undoes</q> the chain rule</p>
+
+				<p>In practice, what this means is that you can do a substitution <m>u=g(x)</m>, <m>du = g'(x) dx</m> inside an integral. This will be useful if you can then rewrite the integrand as a function of <m>u</m> that is easier to integrate than the original integrand as a function of <m>x</m>.</p>
+			</note>
+
+			<note><title>Substitution for definite integrals</title>
+				<p>Substitution also works for definite integrals, but one has to be careful with the limits of integration. There are two methods to evaluate definite integrals using substitution. The first one is often the preferred method. </p>
+				<ol>
+					<li>The idea is to transform the limits of integration from <m>x</m>-values to <m>u</m>-values as you perform the substitution: <me>
+						\int_a^b f((g(x)) g'(x)\ dx = \int_{g(a)}^{g(b)} f(u) \ du, \qquad \text{with }u=g(x), du = g'(x) dx.
+						</me>
+							Then you can evaluate the resulting definite integral in <m>u</m> directly using the Fundamental Theorem of Calculus (i.e. by finding an antiderivative of <m>f(u)</m>).</li>
+						<li>The second method is to first find an antiderivative of the integrand using substitution, rewrite it in terms of the original variable <m>x</m>, and then evaluate at the limits of integration <m>x=a</m> and <m>x=b</m> using the Fundamental Theorem of Calculus. This works as well, but you have to be careful with notation and make sure that you rewrite everything in terms of the <m>x</m>-variable before you evaluate at the limits of integration.</li>
+					</ol>
+				</note>
+			</subsection>
+
+			<references>
+				<biblio><url href="http://www.math.ubc.ca/~CLP/CLP2/clp_2_ic/sec_subs.html">Section 1.4 in CLP2</url></biblio>
+			</references>
+
+	</section>
+
+	<section xml:id="section-integration-areas">
+		<title>Areas between curves</title>
+
+
+	<introduction>
+		<p>We introduced Riemann sums in <xref ref="section-preview" /> and <xref ref="section-integration-riemann" /> as approximations of the area under the graph of a positive function. Then, we argued in <xref ref="section-integration-definite" /> that by taking the limit where the number of rectangles becomes infinite, we obtain a precise calculation of the area. This is the fundamental idea behind Riemann sums and definite integrals.</p>
+
+		<p>In this section we study in more detail the intimate connection between definite integrals and areas between curves. In particular, we drop the assumption that the curve is given by the graph of a positive function. This is our first application of integration, in this case to geometry. We will see many more applications of integration in MATH 146.</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Describe why the area bounded by the graphs of two functions can be written as a definite integral.</li>
+				<li>Write down and evaluate the definite integral representing the area of a given planar region.</li>
+				<li>Differentiate between geometrical situations where integration in <m>y</m> is more appropriate than integration in <m>x</m> to calculate the area of a given planar region.</li>
+				<li>Determine when it is necessary to split a given planar region into sub-regions and use more than one integral to evaluate the area.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-areas-videos">
+			<title>Instructional video</title>
+			<video youtube="KGJ6aM87mCI"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-areas-summary">
+			<title>Key concepts</title>
+				
+			<note><title>Definite integrals and areas between curves</title>
+
+				<p>The area <m>A</m> of the region <m>S</m> between the curves <m>y=f(x)</m>, <m>y=g(x)</m>, and the vertical lines <m>x=a</m> and <m>x=b</m>, with <m>a \leq b</m>, is given by the definite integral <me>A = \int_a^b \left| f(x) - g(x) \right|\ dx.</me>
+						This expression can be obtained by slicing the region into <m>n</m> rectangles of equal width <m>\Delta x</m>. The Riemann sum then gives an approximation of the area <m>S</m>, and the limit <m>n \to \infty</m> calculates <m>A</m>. To recover the integral expression directly, draw a typical rectangle, with width <m>dx</m> and height <m>|f(x) - g(x)|</m>: the area is given by integrating over typical rectangles from <m>x=a</m> to <m>x=b</m>.</p>
+
+					<p>If <m>f(x) \geq g(x)</m> over the interval <m>[a,b]</m>, the integral simplifies to <me>A = \int_a^b (f(x) - g(x) ) dx.</me>
+						In the general case, where <m>f(x) \geq g(x)</m> for some values of <m>x</m> but <m>g(x) \geq f(x)</m> for other values of <m>x</m>, to evaluate the integral above we split the region <m>S</m> into smaller subregions <m>S_1, S_2, \ldots, S_n</m> where either <m>f(x) \geq g(x)</m> or <m>g(x) \geq f(x)</m> over a given subregion. Then we can use the fact that <me>\left| f(x) - g(x) \right| = \begin{cases} f(x) - g(x) \amp \text{if $f(x) \geq g(x)$,}\\
+g(x) - f(x) \amp \text{if $g(x) \geq f(x)$,}
+\end{cases}</me>
+to evaluate the area <m>A_i</m> of each subregion <m>S_i</m>, and add them up to get the area <m>A = A_1 + A_2 + \ldots + A_n</m>.</p>
+			</note>
+
+			<note><title>Vertical vs horizontal slicing</title>
+				<p>Sometimes it is better to calculate the area of a region by slicing it with horizontal rectangles. If the region <m>S</m> is bounded by the curves <m>x=f(y)</m>, <m>x=g(y)</m>, <m>y=c</m> and <m>y=d</m>, with <m>c \leq d</m>, then a typical horizontal rectangle will have height <m>dy</m> and width <m>|f(y) - g(y)|</m>, and the area will be given by integrating from <m>y=c</m> to <m>y=d</m>:
+				<me>
+A = \int_c^d \left| f(y) - g(y) \right|\ dy.
+				</me>
+					If <m>f(y) \geq g(y)</m> over the interval <m>y \in [c,d]</m> (that is, the curve <m>x=f(y)</m> is the right boundary of the region, while the curve <m>x= g(y)</m> is the left boundary), then you can drop the absolute value in the expression above.</p>
+			</note>
+
+		</subsection>
+
+			<references>
+				<biblio><url href="http://www.math.ubc.ca/~CLP/CLP2/clp_2_ic/sec_area.html">Section 1.5 in CLP2</url></biblio>
+			</references>
+
+	</section>
+
+</chapter>
+

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*       on 2020-11-19T13:12:08-07:00       *-->
+<!--*   A recent stable commit (2020-08-09):   *-->
+<!--* 98f21740783f166a773df4dc83cab5293ab63a4a *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Exponentials and logarithms</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", "AMScd.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/lib/jquery.min.js"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/0.13/pretext.js"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/lib/knowl.js"></script><!--knowl.js code controls Sage Cells within knowls--><script xmlns:svg="http://www.w3.org/2000/svg">sagecellEvalName='Evaluate (Sage)';
+</script><link xmlns:svg="http://www.w3.org/2000/svg" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link xmlns:svg="http://www.w3.org/2000/svg" href="developer.css" rel="stylesheet" type="text/css">
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div xmlns:svg="http://www.w3.org/2000/svg" class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MATH 144:</span> <span class="subtitle">Calculus for the Physical Sciences I</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav xmlns:svg="http://www.w3.org/2000/svg" id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-differentiation-inverse.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="differentiation.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-differentiation-inverse-trig.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-differentiation-inverse.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="differentiation.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-differentiation-inverse-trig.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div xmlns:svg="http://www.w3.org/2000/svg" id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link frontmatter">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul><li><a href="preface.html" data-scroll="preface">Preface</a></li></ul>
+</li>
+<li class="link">
+<a href="review.html" data-scroll="review"><span class="codenumber">1</span> <span class="title">Review</span></a><ul>
+<li><a href="section-algebra.html" data-scroll="section-algebra">Algebra</a></li>
+<li><a href="section-functions.html" data-scroll="section-functions">Functions</a></li>
+<li><a href="section-geometry.html" data-scroll="section-geometry">Analytic geometry</a></li>
+<li><a href="section-trigonometry.html" data-scroll="section-trigonometry">Trigonometry</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="preview.html" data-scroll="preview"><span class="codenumber">2</span> <span class="title">A preview of calculus</span></a><ul>
+<li><a href="section-preview.html" data-scroll="section-preview">A preview of differential and integral calculus from kinematics</a></li>
+<li><a href="section-tangent.html" data-scroll="section-tangent">Tangent lines and derivatives</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="limits.html" data-scroll="limits"><span class="codenumber">3</span> <span class="title">Limits</span></a><ul>
+<li><a href="section-limits-informal.html" data-scroll="section-limits-informal">An informal definition of limits</a></li>
+<li><a href="section-limits-formal.html" data-scroll="section-limits-formal">The formal definition of limits</a></li>
+<li><a href="section-limits-infinite.html" data-scroll="section-limits-infinite">Infinite limits and vertical asymptotes</a></li>
+<li><a href="section-evaluate-limits.html" data-scroll="section-evaluate-limits">How to evaluate limits</a></li>
+<li><a href="section-continuity.html" data-scroll="section-continuity">Continuity</a></li>
+<li><a href="section-limits-infinity.html" data-scroll="section-limits-infinity">Limits at infinity and horizontal asymptotes</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="differentiation.html" data-scroll="differentiation"><span class="codenumber">4</span> <span class="title">Differentiation</span></a><ul>
+<li><a href="section-differentiation-derivative.html" data-scroll="section-differentiation-derivative">The derivative of a function</a></li>
+<li><a href="section-differentiation-differentiability.html" data-scroll="section-differentiation-differentiability">Differentiability</a></li>
+<li><a href="section-differentiation-rules.html" data-scroll="section-differentiation-rules">Differentiation rules</a></li>
+<li><a href="section-differentiation-trig.html" data-scroll="section-differentiation-trig">Derivatives of trigonometric functions</a></li>
+<li><a href="section-differentiation-chain.html" data-scroll="section-differentiation-chain">Chain rule</a></li>
+<li><a href="section-differentiation-implicit.html" data-scroll="section-differentiation-implicit">Implict differentiation</a></li>
+<li><a href="section-differentiation-inverse.html" data-scroll="section-differentiation-inverse">Inverse functions</a></li>
+<li><a href="section-differentiation-exponentials.html" data-scroll="section-differentiation-exponentials" class="active">Exponentials and logarithms</a></li>
+<li><a href="section-differentiation-inverse-trig.html" data-scroll="section-differentiation-inverse-trig">Inverse trigonometric functions</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="integration.html" data-scroll="integration"><span class="codenumber">5</span> <span class="title">Integration</span></a><ul>
+<li><a href="section-integration-antiderivative.html" data-scroll="section-integration-antiderivative">Antiderivatives and indefinite integrals</a></li>
+<li><a href="section-integration-riemann.html" data-scroll="section-integration-riemann">Area, displacement and Riemann sums</a></li>
+<li><a href="section-integration-definite.html" data-scroll="section-integration-definite">Definite integrals</a></li>
+<li><a href="section-integration-FTC.html" data-scroll="section-integration-FTC">The Fundamental Theorem of Calculus</a></li>
+<li><a href="section-integration-substitution.html" data-scroll="section-integration-substitution">Substitution</a></li>
+<li><a href="section-integration-areas.html" data-scroll="section-integration-areas">Areas between curves</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="functions_curves.html" data-scroll="functions_curves"><span class="codenumber">6</span> <span class="title">Functions and curves</span></a><ul>
+<li><a href="section-functions-IVT.html" data-scroll="section-functions-IVT">The Intermediate Value Theorem</a></li>
+<li><a href="section-functions-MVT.html" data-scroll="section-functions-MVT">The Mean Value Theorem</a></li>
+<li><a href="section-functions-maxmin.html" data-scroll="section-functions-maxmin">Maxima and minima</a></li>
+<li><a href="section-functions-sketch.html" data-scroll="section-functions-sketch">Curve sketching</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="applications_of_differentiation.html" data-scroll="applications_of_differentiation"><span class="codenumber">7</span> <span class="title">Applications of differentiation</span></a><ul>
+<li><a href="section-app-related.html" data-scroll="section-app-related">Related rates</a></li>
+<li><a href="section-app-optimization.html" data-scroll="section-app-optimization">Optimization</a></li>
+<li><a href="section-app-linear.html" data-scroll="section-app-linear">Linear approximation</a></li>
+<li><a href="section-app-taylor.html" data-scroll="section-app-taylor">Taylor polynomials</a></li>
+<li><a href="section-app-newton.html" data-scroll="section-app-newton">Newton's method</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section xmlns:svg="http://www.w3.org/2000/svg" class="section" id="section-differentiation-exponentials"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">4.8</span> <span class="title">Exponentials and logarithms</span>
+</h2>
+<section class="introduction" id="introduction-36"><p id="p-116">We now introduce exponentials and logarithms. Using what we learned about inverse functions and implicit differentiation, we calculate their derivatives. We also study logarithmic differentiation, which is a fancy application of implicit differentiation.</p></section><article class="objectives goal-like" id="objectives-17"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-37">You should be able to:</div>
+<ul class="disc">
+<li id="li-160">Sketch the graphs of exponential and logarithmic functions, and recall their main properties.</li>
+<li id="li-161">Derive the derivative of exponential and logarithmic functions from the definition of derivatives, inverse functions and implicit differentiation.</li>
+<li id="li-162">Differentiate functions involving exponential and logarithmic functions.</li>
+<li id="li-163">Differentiate functions involving products, quotients or powers by using logarithms (logarithmic differentiation).</li>
+<li id="li-164">Find the number \(e\) as a limit.</li>
+</ul></article><section class="subsection" id="subsection-differentiation-exponentials-videos"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">4.8.1</span> <span class="title">Instructional video</span>
+</h3>
+<div class="video-box" style="width: 100%;padding-top: 56.25%; margin-left: 0%; margin-right: 0%;"><iframe id="video-22" class="video" allowfullscreen="" src="https://www.youtube-nocookie.com/embed/uE-xbwImv-o?&amp;modestbranding=1&amp;rel=0"></iframe></div></section><section class="subsection" id="subsection-differentiation-exponentials-summary"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">4.8.2</span> <span class="title">Key concepts</span>
+</h3>
+<article class="note remark-like" id="note-47"><h6 class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">4.8.1</span><span class="period">.</span><span class="space"> </span><span class="title">Exponential functions.</span>
+</h6>
+<p id="p-117"><dfn class="terminology">Exponential functions</dfn> are functions of the form \(f(x) = a^x\) for some positive constant \(a\text{.}\) The domain of \(f(x)=a^x\text{,}\) for any \(a\text{,}\) is \(\mathbb{R}\text{,}\) while the range (for \(a \neq 1\)) is \((0,\infty)\) (as \(a^x\) is always positive for any real number \(x\)).</p>
+<p id="p-118">For \(a\) and \(b\) positive numbers and \(x\) and \(y\) real numbers, exponential functions satisfy:</p>
+<ul class="disc">
+<li id="li-165">\(a^{x+y} = a^x a^y\text{,}\)</li>
+<li id="li-166">\(a^{x-y} = \frac{a^x}{a^y}\text{,}\)</li>
+<li id="li-167">\((a^x)^y = a^{x y}\text{,}\)</li>
+<li id="li-168">\((ab)^x = a^x b^x\text{.}\)</li>
+</ul></article><article class="note remark-like" id="note-48"><h6 class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">4.8.2</span><span class="period">.</span><span class="space"> </span><span class="title">The natural exponential function.</span>
+</h6>
+<p id="p-119">The base \(e \simeq 2.71828\) is such that the slope of the tangent line to \(y=e^x\) at \((0,1)\) is exactly one. The function \(f(x) = e^x\) is so cool that is has its own name: it is called the <dfn class="terminology">natural exponential function</dfn>.</p></article><article class="note remark-like" id="note-49"><h6 class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">4.8.3</span><span class="period">.</span><span class="space"> </span><span class="title">Logarithmic funcctions.</span>
+</h6>
+<p id="p-120">The <dfn class="terminology">logarithmic function with base \(a\)</dfn>, denoted by \(f(x) = \log_a(x)\text{,}\) is the inverse function of the exponential function \(a^x\text{.}\) That is,</p>
+<div class="displaymath">
+\begin{equation*}
+x = a^y \qquad \text{if and only if} \qquad \log_a(x) = y.
+\end{equation*}
+</div>
+<p data-braille="continuation">The domain of logarithmic functions (for \(a \neq 1\)) is \((0,\infty)\text{,}\) while the range is \(\mathbb{R}\) (as it is the inverse of the exponential function \(a^x\text{,}\) and so the domain and range are exchanged).</p>
+<p id="p-121">By definition of inverse functions, we have:</p>
+<div class="displaymath">
+\begin{align*}
+\log_a(a^x) =\amp x \qquad \text{for }x \in \mathbb{R},\\
+a^{\log_a(x)} =\amp x \qquad \text{for }x \in (0,\infty).
+\end{align*}
+</div>
+<p id="p-122">For \(x\) and \(y\) positive numbers, and \(r\) a real number, logarithmic functions satisfy:</p>
+<ul class="disc">
+<li id="li-169">\(\log_a(xy) = \log_a(x) + \log_a(y)\text{,}\)</li>
+<li id="li-170">\(\log_a\left( \frac{x}{y} \right) = \log_a(x) - \log_a(y)\text{,}\)</li>
+<li id="li-171">\(\displaystyle \log_a\left(x^r \right) = r \log_a(x).\)</li>
+</ul></article><article class="note remark-like" id="note-50"><h6 class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">4.8.4</span><span class="period">.</span><span class="space"> </span><span class="title">The natural logarithm.</span>
+</h6>
+<p id="p-123">Just as the natural exponential function \(e^x\) is very cool, so is its inverse. The logarithm with base \(e\) is called the <dfn class="terminology">natural logarithm</dfn> and is denoted by \(\ln(x) := \log_e(x)\text{.}\)</p></article><article class="note remark-like" id="note-51"><h6 class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">4.8.5</span><span class="period">.</span><span class="space"> </span><span class="title">Change of base formula.</span>
+</h6>
+<p id="p-124">For any positive number \(a \neq 1\text{,}\)</p>
+<div class="displaymath">
+\begin{equation*}
+\log_a(x) = \frac{\ln(x)}{\ln(a)}.
+\end{equation*}
+</div></article><article class="note remark-like" id="note-52"><h6 class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">4.8.6</span><span class="period">.</span><span class="space"> </span><span class="title">Derivatives of exponential and logarithmic functions.</span>
+</h6>
+<div class="displaymath">
+\begin{align*}
+\frac{d}{d x}( e^x) =\amp e^x,\\
+\frac{d}{d x} (a^x) =\amp a^x \ln(a),\\
+\frac{d}{d x}( \ln(x)) =\amp \frac{1}{x},\\
+\frac{d}{d x} (\log_a(x) )=\amp \frac{1}{x \ln(a)}.
+\end{align*}
+</div></article><article class="note remark-like" id="note-53"><h6 class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">4.8.7</span><span class="period">.</span><span class="space"> </span><span class="title">Logarithmic differentiation.</span>
+</h6>
+<p id="p-125">Suppose that you are given a function \(y=f(x)\text{.}\) The idea of logarithmic differentiation is to “take the logarithm and then differentiate”. More precisely, we first take the absolute value (as the argument of a logarithm must always be positive), and then take the natural logarithm on both sides of the relation to get</p>
+<div class="displaymath">
+\begin{equation*}
+\ln|y| = \ln|f(x)| \text{.}
+\end{equation*}
+</div>
+<p data-braille="continuation">Note that if the function \(f(x)\) is always positive, you can drop the absolute value. We then use implicit differentiation, i.e. we differentiate both sides with respect to \(x\text{,}\) considering that \(y\) is an arbitrary function of \(x\text{.}\) We get</p>
+<div class="displaymath">
+\begin{equation*}
+\frac{y'}{y} = \frac{d}{dx} \ln |f(x)|.
+\end{equation*}
+</div>
+<p data-braille="continuation">We then solve for \(y'\text{,}\) and substitute back \(y = f(x)\text{,}\) to get</p>
+<div class="displaymath">
+\begin{equation*}
+y' = f(x) \frac{d}{dx} \ln |f(x)| .
+\end{equation*}
+</div>
+<p data-braille="continuation">We can get \(y'\) by evaluating the remaining derivative on the right-hand-side, for a specific choice of \(f(x)\text{.}\)</p>
+<p id="p-126">This method is useful when it is easier to evaluate the derivative of \(\ln |f(x)|\) than of \(f(x)\text{:}\) for instance, for functions \(f(x)\) such that both the base and the exponent depend on \(x\) (for instance, consider the function \(f(x) = x^x\) with \(x&gt;0\text{,}\) in which case \(\ln f(x)= \ln (x^x) = x \ln x\)), or for functions \(f(x)\) that are complicated products or quotients of functions (in which case logarithmic differentiation is faster than product and quotient rules).</p></article></section><section class="references" id="references-16"><h3 class="heading hide-type">
+<span class="type">Further readings</span> <span class="codenumber">4.8.3</span> <span class="title">Further readings</span>
+</h3>
+<article class="bib" id="biblio-20"><div class="bibitem">[1]</div>  <div class="bibentry"><a class="external" href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_exp_func.html" target="_blank">Section 2.7 in CLP1</a></div></article><article class="bib" id="biblio-21"><div class="bibitem">[2]</div>  <div class="bibentry"><a class="external" href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_diff_logs.html" target="_blank">Section 2.10 in CLP1</a></div></article></section></section></div></main>
+</div>
+</body>
+</html>

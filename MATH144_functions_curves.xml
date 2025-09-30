@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="functions_curves">
+	<title>Functions and curves</title>
+
+	<section xml:id="section-functions-IVT">
+		<title>The Intermediate Value Theorem</title>
+
+		<introduction>
+			<p>After our brief exploration of integrals, we now go back to our study of functions and their properties. In <xref ref="section-continuity" /> we introduced the concept of <q>continuous functions</q>. In this section we explore a fundamental property that is satisfied by all continuous functions, known as the <q>Intermediate Value Theorem</q> (IVT). While the statement of theorem may seem rather obvious, its proof is quite involved, and its applications are far-reaching, in fact even surprising, as we will see! In particular, one application of the IVT is to locate the roots of complicated functions: repeated applications of the IVT gives rises to a numerical root finding method, known as the <q>bisection method</q>.</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Explain and illustrate the Intermediate Value Theorem.</li>
+				<li>Apply the Intermediate Value Theorem to locate the roots of a function.</li>
+				<li>Solve simple problems using the Intermediate Value Theorem.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-IVT-videos">
+			<title>Instructional video</title>
+			<video youtube="EqcBS56nYbg"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-IVT-summary">
+			<title>Key concepts</title>
+			<note><title>Intermediate Value Theorem (IVT)</title>
+				<p>Let <m>f</m> be a continuous function over the interval <m>[a,b]</m>, and let <m>N</m> be any number between <m>f(a)</m> and <m>f(b)</m>, with <m>f(a) \neq f(b)</m>. Then the <term>Intermediate Value Theorem</term> states that there must exist a <m>c \in (a,b)</m> such that <m>f(c) =N</m>.</p>
+
+				<p>Equivalently, for any <m>N</m> between <m>f(a)</m> and <m>f(b)</m>, the horizontal line <m>y=N</m> must intersect the graph of <m>f</m> at least once.</p>
+
+				<p>Two things to note:</p>
+				<ul>
+					<li><m>c</m> may not be unique;</li>
+					<li>If <m>f</m> is not continuous, then the statement of the Intermediate Value Theorem may not hold.</li>
+				</ul>
+			</note>
+
+			<note><title>Using the IVT to locate roots of functions</title>
+				<p>To locate the roots of a continuous function <m>f</m> using the Intermediate Value Theorem, pick two values of <m>x</m>, say <m>x=a</m> and <m>x=b</m>, such that <m>f(a)</m> is negative and <m>f(b)</m> is positive. Then the Intermediate Value Theorem implies that <m>f</m> must have at least one root between <m>x=a</m> and <m>x=b</m>.</p>
+				<p>You can repeat the process using the midpoint of the previous interval to get a better numerical approximation for the location of the root: this is known as the <term>bisection method</term>.</p>
+			</note>
+		</subsection>
+
+			<references>
+				<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/subsection-9.html">Section 1.6.3 in CLP1</url></biblio>
+			</references>
+
+
+	</section>
+
+	<section xml:id="section-functions-MVT">
+		<title>The Mean Value Theorem</title>
+
+		<introduction>
+			<p>Continuous functions satisfy the Intermediate Value Theorem; well, differentiable functions also satisfy their own, nice, theorem, known as the <q>Mean Value Theorem</q> (MVT). This is what we explore in this section. While it may seem daunting at first, the statement of the MVT is in the end fairly obvious. However, it has fundamental consequences. For instance, it follows from the MVT that any function whose derivative vanishes over some interval must be constant over that interval. As a consequence, it follows that two antiderivatives of a given function can only differ by the addition of a constant: a statement that we have used repeatedly! Using the MVT, we can now understand why this statement must be true.</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Explain and illustrate the Mean Value Theorem.</li>
+				<li>Relate the Mean Value Theorem to the notions of average and instantaneous velocities.</li>
+				<li>Solve simple problems using the Mean Value Theorem.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-MVT-videos">
+			<title>Instructional video</title>
+			<video youtube="oobkaTO9Vmo"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-MVT-summary">
+			<title>Key concepts</title>
+			<note><title>Mean Value Theorem (MVT)</title>
+
+				<p>Let <m>f</m> be a function that is continuous on the closed interval <m>[a,b]</m> and differentiable over the open interval <m>(a,b)</m>. Then the <term>Mean Value Theorem</term> states that there is a number <m>c \in (a,b)</m> such that
+				<me>f'(c) = \frac{f(b)-f(a)}{b-a}.</me></p>
+
+				<p>Geometrically, the Mean Value Theorem is saying that there must be a <m>c \in (a,b)</m> such that the tangent line to <m>y=f(x)</m> at <m>x=c</m> is parallel to the secant line between <m>(a,f(a))</m> and <m>(b,f(b))</m>.</p>
+
+				<p>It can also be understood as saying that there must be a <m>c \in (a,b)</m> at which the instantaneous rate of change of <m>f</m> is equal to its average rate of change between <m>a</m> and <m>b</m>.</p>
+
+				<p>Note that as for the Intermediate Value Theorem, <m>c</m> need not be unique; there may be more than one <m>c</m> satisfying the statement of the Mean Value Theorem.</p>
+			</note>
+			<note><title>Rolle's Theorem</title>
+				<p>In the special case where <m>f(a) = f(b)</m> (the secant line is horizontal), then the statement becomes that there must be a <m>c \in (a,b)</m> such that <m>f'(c) = 0</m> (the tangent line is horizontal), which is called <term>Rolle's Theorem</term>.</p>
+			</note>
+
+			<note><title>Important consequences of the Mean Value Theorem</title>
+				<p>The following statements are consequences of the Mean Value Theorem:</p>
+				<ul>
+					<li>If <m>f'(x)=0</m> for all <m>x</m> in some interval <m>(a,b)</m>, then <m>f</m> must be constant on <m>(a,b)</m>.</li>
+					<li>If <m>f'(x) = g'(x)</m> for all <m>x</m> in some interval <m>(a,b)</m>, then <m>f-g</m> must be constant on <m>(a,b)</m>. That is, <m>f(x) = g(x) + C</m> for some constant <m>C</m>.</li>
+				</ul>
+			</note>
+		</subsection>
+
+			<references>
+				<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_mvt.html">Section 2.13 in CLP1</url></biblio>
+			</references>
+
+	</section>
+
+	<section xml:id="section-functions-maxmin">
+		<title>Maxima and minima</title>
+
+		<introduction>
+			<p>In this section we study how to find maxima and minima of functions. We distinguish between local and absolute extrema of a function. We study the Extreme Value Theorem, which provides a simple approach to finding the absolute max and min of a function on a closed interval. Overall, the content of this section is very useful to sketch the graph of complicated functions (<xref ref="section-functions-sketch" />), but also to solve optimization problems, which are very common in science, economics, etc. (<xref ref="section-app-optimization" />)</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Explain and illustrate the definition of local and absolute extrema.</li>
+				<li>Explain and illustrate the definition of critical numbers of a function.</li>
+				<li>Relate critical numbers of a function to its local extrema.</li>
+				<li>Find the critical numbers of a function.</li>
+
+				<li>Explain and illustrate geometrically the Extreme Value Theorem.</li>
+				<li>Find the absolute minimum and maximum of a function on a closed interval.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-maxmin-videos">
+			<title>Instructional video</title>
+			<video youtube="wEUjRKOeTyo"></video>					
+		</subsection>
+
+		<subsection xml:id="subsection-maxmin-summary">
+			<title>Key concepts</title>
+			<note><title>Min and max of a function</title>
+				<p>Let <m>c \in D</m> where <m>D</m> is the domain of <m>f</m>. Then <m>f(c)</m> is:</p>
+				<ul>
+					<li>The <term>absolute maximum</term> of <m>f</m> on <m>D</m> if <m>f(c) \geq f(x)</m> for all <m>x \in D</m>;</li>
+					<li>The <term>absolute minimum</term> of <m>f</m> on <m>D</m> if <m>f(c) \leq f(x)</m> for all <m>x \in D</m>;</li>
+					<li>The <term>local maximum</term> of <m>f</m> on <m>D</m> if <m>f(c) \geq f(x)</m> for all <m>x</m> near <m>c</m>;</li>
+					<li>The <term>local minimum</term> of <m>f</m> on <m>D</m> if <m>f(c) \leq f(x)</m> for all <m>x</m> near <m>c</m>.</li>
+				</ul>
+				<p>Near <m>c</m> means <q>for all <m>x</m> in some open interval containing <m>c</m>.</q></p>
+				<p>In general, absolute minima and maxima can occur either at local minima or maxima, or, if <m>D</m> is a closed interval, at the endpoints of the interval.</p>
+			</note>
+
+			<note><title>Extrema and critical numbers</title>
+				<p>A <term>critical number</term> of <m>f</m> is a number <m>c</m> in the domain <m>D</m> of <m>f</m> such that either <m>f'(c) = 0</m> or <m>f'(c)</m> does not exist.</p>
+
+				<p>If <m>f</m> has a local minimum or maximum at <m>c</m>, then <m>c</m> is a critical number of <m>f</m> (Fermat's Theorem). However, the converse is not true: not all critical numbers are local minima or maxima.</p>
+			</note>
+
+			<note><title>Extreme Value Theorem</title>
+				<p>If <m>f</m> is continuous on <m>[a,b]</m>, then <m>f</m> must attain an absolute maximum <m>f(c)</m> and an absolute minimum <m>f(d)</m> at some numbers <m>c,d \in [a,b]</m>.</p>
+			</note>
+
+			<note><title>How to find the absolute extrema of a continuous function <m>f</m> on a closed interval <m>[a,b]</m></title>
+				<ol>
+					<li>Find the critical numbers of <m>f</m> in <m>(a,b)</m>, and evaluate <m>f</m> at the critical numbers;</li>
+					<li>Evaluate <m>f</m> at the endpoints <m>a</m> and <m>b</m>;</li>
+					<li>Compare the values. The largest of these values is the absolute maximum, while the smallest is the absolute minimum.</li>
+				</ol>
+			</note>
+
+		</subsection>
+			<references>
+				<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_optimise.html">Section 3.5 in CLP1</url></biblio>
+			</references>
+	</section>
+
+
+
+	<section xml:id="section-functions-sketch">
+		<title>Curve sketching</title>
+
+
+
+		<introduction>
+			<p>We now have all the information needed to sketch the graph of complicated functions by hand. In this section we provide a ten-step method for sketching the graph of a function <m>f</m>, using the information provide by <m>f</m>, its derivative <m>f'</m>, and its second derivative <m>f''</m>.</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Find the domain of a function.</li>
+				<li>Find the intercepts of a function.</li>
+				<li>Determine the intervals where a function is positive or negative.</li>
+				<li>Determine whether a function is even, odd, or periodic.</li>
+				<li>Find the vertical, horizontal and slant asymptotes of a function.</li>
+				<li>Find the intervals where a function is increasing and decreasing by studying the first derivative of the function.</li>
+				<li>Find the local minima and maxima of a function (determine whether a function has a local min or max at a given critical number using the First Derivative Test and Second Derivative Test).</li>
+				<li>Find the intervals where a function is concave up and concave down by studying the second derivative of the function.</li>
+				<li>Find the inflection points of a function.</li>
+				<li>Sketch a detailed graph of a given function using information as determined in the 9 steps above.</li>
+</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-sketch-videos">
+			<title>Instructional videos</title>
+				<video youtube="Vyhui3AV8FA"></video>	
+				<video youtube="H1ENyjqn3Tw"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-sketch-summary">
+			<title>Key concepts</title>
+
+			<note><title>Increasing/Decreasing Test</title>
+				<p>Given a function <m>f</m>, one can find the intervals where the function is increasing and decreasing using information from <m>f'</m>:</p>
+				<ul>
+					<li> If <m>f'(x) \gt 0</m> on an interval, then <m>f</m> is increasing on that interval.</li>
+					<li>If <m>f'(x) \lt 0</m> on an interval, then <m>f</m> is decreasing on that interval.</li>
+				</ul>
+			</note>
+
+			<note><title>First Derivative Test</title>
+
+				<p>The first derivative test is useful to determine whether a critical number of a function <m>f</m> is a local min or max, using information from <m>f'</m>.</p>
+
+				<p>Let <m>c</m> be a critical number of a continuous function <m>f</m>.</p>
+				<ul>
+					<li>If <m>f'</m> changes from positive to negative at <m>c</m>, then <m>f</m> has a local max at <m>c</m>.</li>
+					<li>If <m>f'</m> changes from negative to positive at <m>c</m>, then <m>f</m> has a local min at <m>c</m>.</li>
+					<li>If <m>f'</m> does not change sign at <m>c</m>, then <m>f</m> has no local extremum at <m>c</m>.</li>
+				</ul>
+			</note>
+
+			<note><title>Concavity Test</title>
+
+				<p>Given a function <m>f</m>, one can find the intervals where the function is concave up or down using information from <m>f''</m>:</p>
+				<ul>
+					<li>If <m>f''(x) \gt 0</m> on an interval, then <m>f</m> is concave up on that interval (happy).</li>
+					<li>If <m>f''(x) \lt 0</m> on an interval, then <m>f</m> is concave down on that interval (unhappy).</li>
+				</ul>
+				<p>A point where the graph of a function is continuous and where the concavity changes is called an <term>inflection point</term> of <m>f</m>.</p>
+			</note>
+
+			<note><title>Second Derivative Test</title>
+
+				<p>The second derivative test is useful to determin whether a critical number of a function <m>f</m> is a local min or max, using information from <m>f''</m></p>
+
+				<p>Suppose <m>f''</m> is continuous near <m>c</m>:</p>
+				<ul>
+					<li>If <m>f'(c) = 0</m> and <m>f''(c) \gt 0</m>, then <m>f</m> has a local min at <m>c</m>.</li>
+					<li>If <m>f'(c) = 0</m> and <m>f''(c) \lt 0</m>, then <m>f</m> has a local max at <m>c</m>.</li>
+				</ul>
+				<p>Note that if <m>f'(c)=0</m> and <m>f''(c) = 0</m>, then the test is not conclusive: <m>f</m> may have a local max, a local min, or neither.</p>
+			</note>
+
+
+			<note><title>Vertical asymptotes</title>
+				<p>The vertical line <m>x=a</m> is a <term>vertical asymptote</term> of <m>y=f(x)</m> if either
+				<me>\lim_{x \to a^+} f(x) = \pm \infty \qquad \text{or} \qquad \lim_{x \to a^-} f(x) = \pm \infty.</me>
+			</p>
+			</note>
+
+			<note><title>Horizontal asymptotes</title>
+				<p>The horizontal line <m>y=L</m> is a <term>horizontal asymptote</term> of <m>y=f(x)</m> if either <me>\lim_{x \to \infty} f(x) = L, \qquad \text{or} \qquad \lim_{x \to - \infty} f(x) = L.</me></p>
+			</note>
+
+			<note><title>Slant asymptotes</title>
+				<p>Slant asymptotes occur when a function <m>y=f(x)</m> approaches a line (that is not horizontal) as <m>x</m> goes to <m>\pm \infty</m>.</p>
+
+				<p>The line <m>y=m x + b</m>, <m>m \neq 0</m>, is a <term>slant asymptote</term> of <m>y=f(x)</m> if either <me>\lim_{x \to \infty} \left( f(x) - (m x + b) \right) = 0 \qquad \text{or} \qquad \lim_{x \to - \infty} \left( f(x) - (m x + b) \right) = 0.</me>
+						This says that the vertical distance between the graph of <m>y=f(x)</m> and the line <m>y=mx + b</m> approaches <m>0</m> as <m>x \to \infty</m> or <m>x \to -\infty</m>.</p>
+					<p>Slant asymptotes are commonly found when <m>f(x)</m> is a rational function, and the degree of the numerator is one more than the degree of the denominator. Then, it can be found by performing long division for the rational function.</p>
+			</note>
+
+			<note><title>Summary of curve sketching</title><p>Ten step method:</p>
+				<p><em>Information from <m>f(x)</m></em>:</p>
+					<dl>
+						<li><title>1. Domain:</title> find the domain of <m>f</m>.</li>
+						<li><title>2. Intercepts:</title> Find the <m>y</m>-intercepts <m>(0,f(0))</m> and <m>x</m>-intercepts (the points where <m>f(x) = 0</m>).</li>
+						<li><title>3. Positivity:</title> Find where <m>f</m> is positive and negative.</li>
+						<li><title>4. Symmetry:</title> Is <m>f</m> even or odd? Is <m>f</m> periodic?</li>
+						<li><title>5. Asymptotes:</title> Find the vertical, horizontal and slant asymptotes of <m>f</m> if any exist.</li>
+					</dl>
+					<p><em>Information from <m>f'(x)</m>:</em></p>
+					<dl>
+						<li><title>6. Intervals of increase and decrease:</title> Find <m>f'(x)</m> and determine when <m>f'(x) \gt 0</m> (<m>f</m> is increasing) and when <m>f'(x) \lt 0</m> (<m>f</m> is decreasing). </li>
+						<li><title>7. Local max and min points:</title> Find the critical points of <m>f</m>, if any, and identify the local max and min.</li>
+					</dl>
+					<p><em>Information from <m>f''(x)</m>:</em></p>
+					<dl>
+						<li><title>8. Concavity:</title> Find <m>f''(x)</m>, determine when <m>f''(x) \gt 0</m> (<m>f</m> is concave up) and when <m>f''(x) \lt 0</m> (<m>f</m> is concave down). </li>
+						<li><title>9. Inflection points:</title> Find the inflection points of <m>f</m>, if any.</li>
+					</dl>
+
+					<p>And finally...</p>
+					<dl>
+						<li><title>10. Sketch the graph:</title> Plot key points (intercepts, critical points, local max and min, points of inflection), and sketch the curve together with its asymptotes.</li>
+					</dl>
+				</note>
+
+			</subsection>
+
+			<references>
+				<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_curve_sketch.html">Section 3.6 in CLP1</url></biblio>
+			</references>
+	</section>
+
+
+</chapter>
+

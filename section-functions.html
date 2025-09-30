@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*       on 2020-11-19T13:12:07-07:00       *-->
+<!--*   A recent stable commit (2020-08-09):   *-->
+<!--* 98f21740783f166a773df4dc83cab5293ab63a4a *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Functions</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", "AMScd.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/lib/jquery.min.js"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/0.13/pretext.js"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/lib/knowl.js"></script><!--knowl.js code controls Sage Cells within knowls--><script xmlns:svg="http://www.w3.org/2000/svg">sagecellEvalName='Evaluate (Sage)';
+</script><link xmlns:svg="http://www.w3.org/2000/svg" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link xmlns:svg="http://www.w3.org/2000/svg" href="developer.css" rel="stylesheet" type="text/css">
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div xmlns:svg="http://www.w3.org/2000/svg" class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MATH 144:</span> <span class="subtitle">Calculus for the Physical Sciences I</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav xmlns:svg="http://www.w3.org/2000/svg" id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-algebra.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="review.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-geometry.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-algebra.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="review.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-geometry.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div xmlns:svg="http://www.w3.org/2000/svg" id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link frontmatter">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul><li><a href="preface.html" data-scroll="preface">Preface</a></li></ul>
+</li>
+<li class="link">
+<a href="review.html" data-scroll="review"><span class="codenumber">1</span> <span class="title">Review</span></a><ul>
+<li><a href="section-algebra.html" data-scroll="section-algebra">Algebra</a></li>
+<li><a href="section-functions.html" data-scroll="section-functions" class="active">Functions</a></li>
+<li><a href="section-geometry.html" data-scroll="section-geometry">Analytic geometry</a></li>
+<li><a href="section-trigonometry.html" data-scroll="section-trigonometry">Trigonometry</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="preview.html" data-scroll="preview"><span class="codenumber">2</span> <span class="title">A preview of calculus</span></a><ul>
+<li><a href="section-preview.html" data-scroll="section-preview">A preview of differential and integral calculus from kinematics</a></li>
+<li><a href="section-tangent.html" data-scroll="section-tangent">Tangent lines and derivatives</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="limits.html" data-scroll="limits"><span class="codenumber">3</span> <span class="title">Limits</span></a><ul>
+<li><a href="section-limits-informal.html" data-scroll="section-limits-informal">An informal definition of limits</a></li>
+<li><a href="section-limits-formal.html" data-scroll="section-limits-formal">The formal definition of limits</a></li>
+<li><a href="section-limits-infinite.html" data-scroll="section-limits-infinite">Infinite limits and vertical asymptotes</a></li>
+<li><a href="section-evaluate-limits.html" data-scroll="section-evaluate-limits">How to evaluate limits</a></li>
+<li><a href="section-continuity.html" data-scroll="section-continuity">Continuity</a></li>
+<li><a href="section-limits-infinity.html" data-scroll="section-limits-infinity">Limits at infinity and horizontal asymptotes</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="differentiation.html" data-scroll="differentiation"><span class="codenumber">4</span> <span class="title">Differentiation</span></a><ul>
+<li><a href="section-differentiation-derivative.html" data-scroll="section-differentiation-derivative">The derivative of a function</a></li>
+<li><a href="section-differentiation-differentiability.html" data-scroll="section-differentiation-differentiability">Differentiability</a></li>
+<li><a href="section-differentiation-rules.html" data-scroll="section-differentiation-rules">Differentiation rules</a></li>
+<li><a href="section-differentiation-trig.html" data-scroll="section-differentiation-trig">Derivatives of trigonometric functions</a></li>
+<li><a href="section-differentiation-chain.html" data-scroll="section-differentiation-chain">Chain rule</a></li>
+<li><a href="section-differentiation-implicit.html" data-scroll="section-differentiation-implicit">Implict differentiation</a></li>
+<li><a href="section-differentiation-inverse.html" data-scroll="section-differentiation-inverse">Inverse functions</a></li>
+<li><a href="section-differentiation-exponentials.html" data-scroll="section-differentiation-exponentials">Exponentials and logarithms</a></li>
+<li><a href="section-differentiation-inverse-trig.html" data-scroll="section-differentiation-inverse-trig">Inverse trigonometric functions</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="integration.html" data-scroll="integration"><span class="codenumber">5</span> <span class="title">Integration</span></a><ul>
+<li><a href="section-integration-antiderivative.html" data-scroll="section-integration-antiderivative">Antiderivatives and indefinite integrals</a></li>
+<li><a href="section-integration-riemann.html" data-scroll="section-integration-riemann">Area, displacement and Riemann sums</a></li>
+<li><a href="section-integration-definite.html" data-scroll="section-integration-definite">Definite integrals</a></li>
+<li><a href="section-integration-FTC.html" data-scroll="section-integration-FTC">The Fundamental Theorem of Calculus</a></li>
+<li><a href="section-integration-substitution.html" data-scroll="section-integration-substitution">Substitution</a></li>
+<li><a href="section-integration-areas.html" data-scroll="section-integration-areas">Areas between curves</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="functions_curves.html" data-scroll="functions_curves"><span class="codenumber">6</span> <span class="title">Functions and curves</span></a><ul>
+<li><a href="section-functions-IVT.html" data-scroll="section-functions-IVT">The Intermediate Value Theorem</a></li>
+<li><a href="section-functions-MVT.html" data-scroll="section-functions-MVT">The Mean Value Theorem</a></li>
+<li><a href="section-functions-maxmin.html" data-scroll="section-functions-maxmin">Maxima and minima</a></li>
+<li><a href="section-functions-sketch.html" data-scroll="section-functions-sketch">Curve sketching</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="applications_of_differentiation.html" data-scroll="applications_of_differentiation"><span class="codenumber">7</span> <span class="title">Applications of differentiation</span></a><ul>
+<li><a href="section-app-related.html" data-scroll="section-app-related">Related rates</a></li>
+<li><a href="section-app-optimization.html" data-scroll="section-app-optimization">Optimization</a></li>
+<li><a href="section-app-linear.html" data-scroll="section-app-linear">Linear approximation</a></li>
+<li><a href="section-app-taylor.html" data-scroll="section-app-taylor">Taylor polynomials</a></li>
+<li><a href="section-app-newton.html" data-scroll="section-app-newton">Newton's method</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section xmlns:svg="http://www.w3.org/2000/svg" class="section" id="section-functions"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">1.2</span> <span class="title">Functions</span>
+</h2>
+<section class="subsection" id="subsection-functions-things"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">1.2.1</span> <span class="title">Things to know</span>
+</h3>
+<p id="p-9">A <dfn class="terminology">function</dfn> \(f\) is a rule that assigns to each element \(x\) in a set \(D\) exactly one element, called \(f(x)\text{,}\) in a set \(E\text{.}\)</p>
+<ul class="disc">
+<li id="li-24">
+<dfn class="terminology">Domain and range:</dfn> The set \(D\) is called the <dfn class="terminology">domain</dfn> of \(f\text{,}\) while the <dfn class="terminology">range</dfn> of \(f\) is the set of all possible values of \(f(x)\) as \(x\) varies through the domain.</li>
+<li id="li-25">
+<dfn class="terminology">Graph of a function:</dfn> all points in the \(xy\)-plane such that \(y=f(x)\) with \(x\) in the domain of \(f\text{.}\)</li>
+<li id="li-26">
+<dfn class="terminology">Vertical line test:</dfn> A curve in the \(xy\)-plane is the graph of a function of \(x\) if and only if no vertical line intersects the curve more than once.</li>
+<li id="li-27">
+<dfn class="terminology">Piecewise defined functions:</dfn> Functions that are defined using different formulae for different parts of their domains.</li>
+<li id="li-28">
+<dfn class="terminology">Absolute value function:</dfn> \(f(x) = |x|\) is defined by<div class="displaymath">
+\begin{equation*}
+|x| = \begin{cases} x \amp \text{for $x\geq 0$},\\
+-x \amp \text{for $x\lt 0$}.
+\end{cases}.
+\end{equation*}
+</div>
+</li>
+<li id="li-29">
+<dfn class="terminology">Increasing and decreasing functions:</dfn> A function is <dfn class="terminology">increasing</dfn> (resp. <dfn class="terminology">decreasing</dfn>) on some interval \(I\) if \(f(x_1)\lt f(x_2)\) (resp. \(f(x_1) \gt f(x_2)\)) for all \(x_1, x_2 \in I\) such that \(x_1 \lt x_2\) (resp. \(x_1 \gt x_2\)).</li>
+<li id="li-30">
+<dfn class="terminology">Odd and even functions:</dfn> A function \(f\) such that \(f(x) = f(-x)\) is <dfn class="terminology">even</dfn>, while if \(f(x) = - f(-x)\) it is <dfn class="terminology">odd</dfn>.</li>
+<li id="li-31">
+<dfn class="terminology">Transformations of functions:</dfn><ul class="circle">
+<li id="li-32">Vertical shift: \(y = f(x) + k\text{,}\)</li>
+<li id="li-33">Horizontal shift: \(y = f(x -k)\text{,}\)</li>
+<li id="li-34">Vertical stretch: \(y = c f(x)\text{,}\)</li>
+<li id="li-35">Horizontal stretch: \(y = f(x/c)\text{,}\)</li>
+<li id="li-36">Reflection about the \(x\)-axis: \(y = - f(x)\text{,}\)</li>
+<li id="li-37">Reflection about the \(y\)-axis: \(y = f(-x)\text{,}\)</li>
+<li id="li-38">Composition of functions: \((f \circ g)(x) = f(g(x))\text{.}\) Note that the domain of \(f \circ g\) is the set of all \(x\) in the domain of \(g\) such that \(g(x)\) is in the domain of \(f\text{.}\)</li>
+</ul>
+</li>
+<li id="li-39">
+<dfn class="terminology">Types of functions:</dfn><ul class="circle">
+<li id="li-40">
+<dfn class="terminology">Linear function:</dfn> \(f(x) = mx + b\text{.}\) Its graph is a line with slope \(m\) and \(y\)-intercept \(b\text{.}\)</li>
+<li id="li-41">
+<dfn class="terminology">Polynomial function:</dfn> \(f(x) = a_n x^n + a_{n-1} x^{n-1} + \ldots + a_1 x + a_0\text{.}\) The <dfn class="terminology">degree</dfn> of \(f(x)\) is \(n\text{.}\) When \(n=2\text{,}\) \(f(x)\) is called <dfn class="terminology">quadratic</dfn>, while it is called <dfn class="terminology">cubic</dfn> if \(n=3\text{.}\)</li>
+<li id="li-42">
+<dfn class="terminology">Power function:</dfn> \(f(x) = x^a\text{.}\)  If \(a\) is a positive integer, then \(f(x)\) is a particular example of a polynomial function. If \(a=1/n\) with \(n\) a positive integer, then \(f(x)\) is a <dfn class="terminology">root function</dfn> (for example, for \(a=1/2\) it is the familiar square root function \(f(x) = x^{1/2} = \sqrt{x}\)). For \(a=-1\text{,}\) it is the <dfn class="terminology">reciprocal function</dfn> \(f(x) = 1/x\text{.}\)</li>
+<li id="li-43">
+<dfn class="terminology">Rational function:</dfn> \(f(x) = \frac{P(x)}{Q(x)}\) where \(P(x)\) and \(Q(x)\) are polynomial functions.</li>
+<li id="li-44">
+<dfn class="terminology">Algebraic function:</dfn> A function that can be constructed using algebraic operations (such as addition, subtraction, multiplication, division, and taking roots) starting with a polynomial function. All rational functions are clearly algebraic.</li>
+</ul>
+</li>
+</ul></section><section class="subsection" id="subsection-functions-videos"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">1.2.2</span> <span class="title">Review videos</span>
+</h3>
+<section class="introduction" id="introduction-4"><p id="p-10">The following review videos may be useful:</p></section><figure class="figure figure-like" id="figure-4"><div class="video-box" style="width: 100%;padding-top: 56.25%; margin-left: 0%; margin-right: 0%;"><iframe id="video-R5" class="video" allowfullscreen="" src="https://www.youtube-nocookie.com/embed/onmTUoOu8sE?&amp;modestbranding=1&amp;rel=0"></iframe></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.2.1<span class="period">.</span></span><span class="space"> </span>A review video on functions</figcaption></figure><figure class="figure figure-like" id="figure-5"><div class="video-box" style="width: 100%;padding-top: 56.25%; margin-left: 0%; margin-right: 0%;"><iframe id="video-R6" class="video" allowfullscreen="" src="https://www.youtube-nocookie.com/embed/Y0cqY8Zf6AQ?&amp;modestbranding=1&amp;rel=0"></iframe></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.2.2<span class="period">.</span></span><span class="space"> </span>A review video on transformations of functions</figcaption></figure><figure class="figure figure-like" id="figure-6"><div class="video-box" style="width: 100%;padding-top: 56.25%; margin-left: 0%; margin-right: 0%;"><iframe id="video-R7" class="video" allowfullscreen="" src="https://www.youtube-nocookie.com/embed/90I1XKJV8tI?&amp;modestbranding=1&amp;rel=0"></iframe></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">1.2.3<span class="period">.</span></span><span class="space"> </span>A review video on composition of functions</figcaption></figure></section></section></div></main>
+</div>
+</body>
+</html>

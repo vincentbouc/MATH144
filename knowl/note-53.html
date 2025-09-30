@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*       on 2020-11-19T13:12:09-07:00       *-->
+<!--*   A recent stable commit (2020-08-09):   *-->
+<!--* 98f21740783f166a773df4dc83cab5293ab63a4a *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<article class="note remark-like"><h6 xmlns:svg="http://www.w3.org/2000/svg" class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">4.8.7</span><span class="period">.</span><span class="space"> </span><span class="title">Logarithmic differentiation.</span>
+</h6>
+<p>Suppose that you are given a function \(y=f(x)\text{.}\) The idea of logarithmic differentiation is to “take the logarithm and then differentiate”. More precisely, we first take the absolute value (as the argument of a logarithm must always be positive), and then take the natural logarithm on both sides of the relation to get</p>
+<div xmlns:svg="http://www.w3.org/2000/svg" class="displaymath">
+\begin{equation*}
+\ln|y| = \ln|f(x)| \text{.}
+\end{equation*}
+</div>
+<p data-braille="continuation">Note that if the function \(f(x)\) is always positive, you can drop the absolute value. We then use implicit differentiation, i.e. we differentiate both sides with respect to \(x\text{,}\) considering that \(y\) is an arbitrary function of \(x\text{.}\) We get</p>
+<div xmlns:svg="http://www.w3.org/2000/svg" class="displaymath">
+\begin{equation*}
+\frac{y'}{y} = \frac{d}{dx} \ln |f(x)|.
+\end{equation*}
+</div>
+<p data-braille="continuation">We then solve for \(y'\text{,}\) and substitute back \(y = f(x)\text{,}\) to get</p>
+<div xmlns:svg="http://www.w3.org/2000/svg" class="displaymath">
+\begin{equation*}
+y' = f(x) \frac{d}{dx} \ln |f(x)| .
+\end{equation*}
+</div>
+<p data-braille="continuation">We can get \(y'\) by evaluating the remaining derivative on the right-hand-side, for a specific choice of \(f(x)\text{.}\)</p>
+<p xmlns:svg="http://www.w3.org/2000/svg">This method is useful when it is easier to evaluate the derivative of \(\ln |f(x)|\) than of \(f(x)\text{:}\) for instance, for functions \(f(x)\) such that both the base and the exponent depend on \(x\) (for instance, consider the function \(f(x) = x^x\) with \(x&gt;0\text{,}\) in which case \(\ln f(x)= \ln (x^x) = x \ln x\)), or for functions \(f(x)\) that are complicated products or quotients of functions (in which case logarithmic differentiation is faster than product and quotient rules).</p></article><span class="incontext"><a href="section-differentiation-exponentials.html#note-53">in-context</a></span>
+</body>
+</html>

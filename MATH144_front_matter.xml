@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<frontmatter xml:id="front">
+
+    <titlepage>
+        <author>
+            <personname>Vincent Bouchard</personname>
+            <institution>University of Alberta</institution>
+        </author>
+        <date><today /></date>
+    </titlepage>
+
+    <abstract>
+        <p>These are notes for MATH 144 offered at the University of Alberta.</p>
+</abstract>
+
+<preface xml:id="preface">
+	<p>These notes are not meant to be complete lectures notes for MATH 144. Rather, they are structured to accompany the lectures offered at the University of Alberta.</p>
+
+	<p>Each lecture in the course corresponds to a subsection in the notes. Further, each subsection is structured as follows:</p>
+	<ul>
+		<li>A brief summary of the content of the section;</li>
+		<li>The learning objectives of the section;</li>
+		<li>The instructional videos, which should be watched before the live lecture;</li>
+		<li>A summary section of the key concepts covered in the section;</li>
+		<li>A reference to further readings in the CLP calculus textbooks.</li>
+	</ul>
+	<p>The idea is that you should watch the videos, review the key concepts, and complete the pre-class quiz on eClass before the associated lecture. The live lecture will then be devoted mostly to examples and problem solving. The resulting in-class notes, which will accompany this document by providing many solved examples, will be posted on eClass.</p>
+
+	<p>Let us now delve into the beauty and depth of calculus!</p>
+
+</preface>
+    
+    
+</frontmatter>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*       on 2020-11-19T13:12:08-07:00       *-->
+<!--*   A recent stable commit (2020-08-09):   *-->
+<!--* 98f21740783f166a773df4dc83cab5293ab63a4a *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Curve sketching</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", "AMScd.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/lib/jquery.min.js"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/0.13/pretext.js"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script xmlns:svg="http://www.w3.org/2000/svg" src="https://pretextbook.org/js/lib/knowl.js"></script><!--knowl.js code controls Sage Cells within knowls--><script xmlns:svg="http://www.w3.org/2000/svg">sagecellEvalName='Evaluate (Sage)';
+</script><link xmlns:svg="http://www.w3.org/2000/svg" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link xmlns:svg="http://www.w3.org/2000/svg" href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link xmlns:svg="http://www.w3.org/2000/svg" href="developer.css" rel="stylesheet" type="text/css">
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div xmlns:svg="http://www.w3.org/2000/svg" class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MATH 144:</span> <span class="subtitle">Calculus for the Physical Sciences I</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav xmlns:svg="http://www.w3.org/2000/svg" id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-functions-maxmin.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="functions_curves.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="applications_of_differentiation.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-functions-maxmin.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="functions_curves.html" title="Up">Up</a><a class="next-button button toolbar-item" href="applications_of_differentiation.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div xmlns:svg="http://www.w3.org/2000/svg" id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link frontmatter">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul><li><a href="preface.html" data-scroll="preface">Preface</a></li></ul>
+</li>
+<li class="link">
+<a href="review.html" data-scroll="review"><span class="codenumber">1</span> <span class="title">Review</span></a><ul>
+<li><a href="section-algebra.html" data-scroll="section-algebra">Algebra</a></li>
+<li><a href="section-functions.html" data-scroll="section-functions">Functions</a></li>
+<li><a href="section-geometry.html" data-scroll="section-geometry">Analytic geometry</a></li>
+<li><a href="section-trigonometry.html" data-scroll="section-trigonometry">Trigonometry</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="preview.html" data-scroll="preview"><span class="codenumber">2</span> <span class="title">A preview of calculus</span></a><ul>
+<li><a href="section-preview.html" data-scroll="section-preview">A preview of differential and integral calculus from kinematics</a></li>
+<li><a href="section-tangent.html" data-scroll="section-tangent">Tangent lines and derivatives</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="limits.html" data-scroll="limits"><span class="codenumber">3</span> <span class="title">Limits</span></a><ul>
+<li><a href="section-limits-informal.html" data-scroll="section-limits-informal">An informal definition of limits</a></li>
+<li><a href="section-limits-formal.html" data-scroll="section-limits-formal">The formal definition of limits</a></li>
+<li><a href="section-limits-infinite.html" data-scroll="section-limits-infinite">Infinite limits and vertical asymptotes</a></li>
+<li><a href="section-evaluate-limits.html" data-scroll="section-evaluate-limits">How to evaluate limits</a></li>
+<li><a href="section-continuity.html" data-scroll="section-continuity">Continuity</a></li>
+<li><a href="section-limits-infinity.html" data-scroll="section-limits-infinity">Limits at infinity and horizontal asymptotes</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="differentiation.html" data-scroll="differentiation"><span class="codenumber">4</span> <span class="title">Differentiation</span></a><ul>
+<li><a href="section-differentiation-derivative.html" data-scroll="section-differentiation-derivative">The derivative of a function</a></li>
+<li><a href="section-differentiation-differentiability.html" data-scroll="section-differentiation-differentiability">Differentiability</a></li>
+<li><a href="section-differentiation-rules.html" data-scroll="section-differentiation-rules">Differentiation rules</a></li>
+<li><a href="section-differentiation-trig.html" data-scroll="section-differentiation-trig">Derivatives of trigonometric functions</a></li>
+<li><a href="section-differentiation-chain.html" data-scroll="section-differentiation-chain">Chain rule</a></li>
+<li><a href="section-differentiation-implicit.html" data-scroll="section-differentiation-implicit">Implict differentiation</a></li>
+<li><a href="section-differentiation-inverse.html" data-scroll="section-differentiation-inverse">Inverse functions</a></li>
+<li><a href="section-differentiation-exponentials.html" data-scroll="section-differentiation-exponentials">Exponentials and logarithms</a></li>
+<li><a href="section-differentiation-inverse-trig.html" data-scroll="section-differentiation-inverse-trig">Inverse trigonometric functions</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="integration.html" data-scroll="integration"><span class="codenumber">5</span> <span class="title">Integration</span></a><ul>
+<li><a href="section-integration-antiderivative.html" data-scroll="section-integration-antiderivative">Antiderivatives and indefinite integrals</a></li>
+<li><a href="section-integration-riemann.html" data-scroll="section-integration-riemann">Area, displacement and Riemann sums</a></li>
+<li><a href="section-integration-definite.html" data-scroll="section-integration-definite">Definite integrals</a></li>
+<li><a href="section-integration-FTC.html" data-scroll="section-integration-FTC">The Fundamental Theorem of Calculus</a></li>
+<li><a href="section-integration-substitution.html" data-scroll="section-integration-substitution">Substitution</a></li>
+<li><a href="section-integration-areas.html" data-scroll="section-integration-areas">Areas between curves</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="functions_curves.html" data-scroll="functions_curves"><span class="codenumber">6</span> <span class="title">Functions and curves</span></a><ul>
+<li><a href="section-functions-IVT.html" data-scroll="section-functions-IVT">The Intermediate Value Theorem</a></li>
+<li><a href="section-functions-MVT.html" data-scroll="section-functions-MVT">The Mean Value Theorem</a></li>
+<li><a href="section-functions-maxmin.html" data-scroll="section-functions-maxmin">Maxima and minima</a></li>
+<li><a href="section-functions-sketch.html" data-scroll="section-functions-sketch" class="active">Curve sketching</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="applications_of_differentiation.html" data-scroll="applications_of_differentiation"><span class="codenumber">7</span> <span class="title">Applications of differentiation</span></a><ul>
+<li><a href="section-app-related.html" data-scroll="section-app-related">Related rates</a></li>
+<li><a href="section-app-optimization.html" data-scroll="section-app-optimization">Optimization</a></li>
+<li><a href="section-app-linear.html" data-scroll="section-app-linear">Linear approximation</a></li>
+<li><a href="section-app-taylor.html" data-scroll="section-app-taylor">Taylor polynomials</a></li>
+<li><a href="section-app-newton.html" data-scroll="section-app-newton">Newton's method</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section xmlns:svg="http://www.w3.org/2000/svg" class="section" id="section-functions-sketch"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">6.4</span> <span class="title">Curve sketching</span>
+</h2>
+<section class="introduction" id="introduction-58"><p id="p-203">We now have all the information needed to sketch the graph of complicated functions by hand. In this section we provide a ten-step method for sketching the graph of a function \(f\text{,}\) using the information provide by \(f\text{,}\) its derivative \(f'\text{,}\) and its second derivative \(f''\text{.}\)</p></section><article class="objectives goal-like" id="objectives-28"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-59"><p id="p-204">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-249">Find the domain of a function.</li>
+<li id="li-250">Find the intercepts of a function.</li>
+<li id="li-251">Determine the intervals where a function is positive or negative.</li>
+<li id="li-252">Determine whether a function is even, odd, or periodic.</li>
+<li id="li-253">Find the vertical, horizontal and slant asymptotes of a function.</li>
+<li id="li-254">Find the intervals where a function is increasing and decreasing by studying the first derivative of the function.</li>
+<li id="li-255">Find the local minima and maxima of a function (determine whether a function has a local min or max at a given critical number using the First Derivative Test and Second Derivative Test).</li>
+<li id="li-256">Find the intervals where a function is concave up and concave down by studying the second derivative of the function.</li>
+<li id="li-257">Find the inflection points of a function.</li>
+<li id="li-258">Sketch a detailed graph of a given function using information as determined in the 9 steps above.</li>
+</ul></article><section class="subsection" id="subsection-sketch-videos"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">6.4.1</span> <span class="title">Instructional videos</span>
+</h3>
+<div class="video-box" style="width: 100%;padding-top: 56.25%; margin-left: 0%; margin-right: 0%;"><iframe id="video-33" class="video" allowfullscreen="" src="https://www.youtube-nocookie.com/embed/Vyhui3AV8FA?&amp;modestbranding=1&amp;rel=0"></iframe></div>
+<div class="video-box" style="width: 100%;padding-top: 56.25%; margin-left: 0%; margin-right: 0%;"><iframe id="video-34" class="video" allowfullscreen="" src="https://www.youtube-nocookie.com/embed/H1ENyjqn3Tw?&amp;modestbranding=1&amp;rel=0"></iframe></div></section><section class="subsection" id="subsection-sketch-summary"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">6.4.2</span> <span class="title">Key concepts</span>
+</h3>
+<article class="note remark-like" id="note-85"><h6 class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">6.4.1</span><span class="period">.</span><span class="space"> </span><span class="title">Increasing/Decreasing Test.</span>
+</h6>
+<p id="p-205">Given a function \(f\text{,}\) one can find the intervals where the function is increasing and decreasing using information from \(f'\text{:}\)</p>
+<ul class="disc">
+<li id="li-259">If \(f'(x) \gt 0\) on an interval, then \(f\) is increasing on that interval.</li>
+<li id="li-260">If \(f'(x) \lt 0\) on an interval, then \(f\) is decreasing on that interval.</li>
+</ul></article><article class="note remark-like" id="note-86"><h6 class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">6.4.2</span><span class="period">.</span><span class="space"> </span><span class="title">First Derivative Test.</span>
+</h6>
+<p id="p-206">The first derivative test is useful to determine whether a critical number of a function \(f\) is a local min or max, using information from \(f'\text{.}\)</p>
+<p id="p-207">Let \(c\) be a critical number of a continuous function \(f\text{.}\)</p>
+<ul class="disc">
+<li id="li-261">If \(f'\) changes from positive to negative at \(c\text{,}\) then \(f\) has a local max at \(c\text{.}\)</li>
+<li id="li-262">If \(f'\) changes from negative to positive at \(c\text{,}\) then \(f\) has a local min at \(c\text{.}\)</li>
+<li id="li-263">If \(f'\) does not change sign at \(c\text{,}\) then \(f\) has no local extremum at \(c\text{.}\)</li>
+</ul></article><article class="note remark-like" id="note-87"><h6 class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">6.4.3</span><span class="period">.</span><span class="space"> </span><span class="title">Concavity Test.</span>
+</h6>
+<p id="p-208">Given a function \(f\text{,}\) one can find the intervals where the function is concave up or down using information from \(f''\text{:}\)</p>
+<ul class="disc">
+<li id="li-264">If \(f''(x) \gt 0\) on an interval, then \(f\) is concave up on that interval (happy).</li>
+<li id="li-265">If \(f''(x) \lt 0\) on an interval, then \(f\) is concave down on that interval (unhappy).</li>
+</ul>
+<p id="p-209">A point where the graph of a function is continuous and where the concavity changes is called an <dfn class="terminology">inflection point</dfn> of \(f\text{.}\)</p></article><article class="note remark-like" id="note-88"><h6 class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">6.4.4</span><span class="period">.</span><span class="space"> </span><span class="title">Second Derivative Test.</span>
+</h6>
+<p id="p-210">The second derivative test is useful to determin whether a critical number of a function \(f\) is a local min or max, using information from \(f''\)</p>
+<p id="p-211">Suppose \(f''\) is continuous near \(c\text{:}\)</p>
+<ul class="disc">
+<li id="li-266">If \(f'(c) = 0\) and \(f''(c) \gt 0\text{,}\) then \(f\) has a local min at \(c\text{.}\)</li>
+<li id="li-267">If \(f'(c) = 0\) and \(f''(c) \lt 0\text{,}\) then \(f\) has a local max at \(c\text{.}\)</li>
+</ul>
+<p id="p-212">Note that if \(f'(c)=0\) and \(f''(c) = 0\text{,}\) then the test is not conclusive: \(f\) may have a local max, a local min, or neither.</p></article><article class="note remark-like" id="note-89"><h6 class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">6.4.5</span><span class="period">.</span><span class="space"> </span><span class="title">Vertical asymptotes.</span>
+</h6>
+<p id="p-213">The vertical line \(x=a\) is a <dfn class="terminology">vertical asymptote</dfn> of \(y=f(x)\) if either</p>
+<div class="displaymath">
+\begin{equation*}
+\lim_{x \to a^+} f(x) = \pm \infty \qquad \text{or} \qquad \lim_{x \to a^-} f(x) = \pm \infty.
+\end{equation*}
+</div></article><article class="note remark-like" id="note-90"><h6 class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">6.4.6</span><span class="period">.</span><span class="space"> </span><span class="title">Horizontal asymptotes.</span>
+</h6>
+<p id="p-214">The horizontal line \(y=L\) is a <dfn class="terminology">horizontal asymptote</dfn> of \(y=f(x)\) if either</p>
+<div class="displaymath">
+\begin{equation*}
+\lim_{x \to \infty} f(x) = L, \qquad \text{or} \qquad \lim_{x \to - \infty} f(x) = L.
+\end{equation*}
+</div></article><article class="note remark-like" id="note-91"><h6 class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">6.4.7</span><span class="period">.</span><span class="space"> </span><span class="title">Slant asymptotes.</span>
+</h6>
+<p id="p-215">Slant asymptotes occur when a function \(y=f(x)\) approaches a line (that is not horizontal) as \(x\) goes to \(\pm \infty\text{.}\)</p>
+<p id="p-216">The line \(y=m x + b\text{,}\) \(m \neq 0\text{,}\) is a <dfn class="terminology">slant asymptote</dfn> of \(y=f(x)\) if either</p>
+<div class="displaymath">
+\begin{equation*}
+\lim_{x \to \infty} \left( f(x) - (m x + b) \right) = 0 \qquad \text{or} \qquad \lim_{x \to - \infty} \left( f(x) - (m x + b) \right) = 0.
+\end{equation*}
+</div>
+<p data-braille="continuation">This says that the vertical distance between the graph of \(y=f(x)\) and the line \(y=mx + b\) approaches \(0\) as \(x \to \infty\) or \(x \to -\infty\text{.}\)</p>
+<p id="p-217">Slant asymptotes are commonly found when \(f(x)\) is a rational function, and the degree of the numerator is one more than the degree of the denominator. Then, it can be found by performing long division for the rational function.</p></article><article class="note remark-like" id="note-92"><h6 class="heading">
+<span class="type">Concept</span><span class="space"> </span><span class="codenumber">6.4.8</span><span class="period">.</span><span class="space"> </span><span class="title">Summary of curve sketching.</span>
+</h6>
+<p id="p-218">Ten step method:</p>
+<p id="p-219"><em class="emphasis">Information from \(f(x)\)</em>:</p>
+<dl class="description-list">
+<dt id="li-268">1. Domain:</dt>
+<dd> find the domain of \(f\text{.}\)</dd>
+<dt id="li-269">2. Intercepts:</dt>
+<dd> Find the \(y\)-intercepts \((0,f(0))\) and \(x\)-intercepts (the points where \(f(x) = 0\)).</dd>
+<dt id="li-270">3. Positivity:</dt>
+<dd> Find where \(f\) is positive and negative.</dd>
+<dt id="li-271">4. Symmetry:</dt>
+<dd> Is \(f\) even or odd? Is \(f\) periodic?</dd>
+<dt id="li-272">5. Asymptotes:</dt>
+<dd> Find the vertical, horizontal and slant asymptotes of \(f\) if any exist.</dd>
+</dl>
+<p id="p-220"><em class="emphasis">Information from \(f'(x)\text{:}\)</em></p>
+<dl class="description-list">
+<dt id="li-273">6. Intervals of increase and decrease:</dt>
+<dd> Find \(f'(x)\) and determine when \(f'(x) \gt 0\) (\(f\) is increasing) and when \(f'(x) \lt 0\) (\(f\) is decreasing).</dd>
+<dt id="li-274">7. Local max and min points:</dt>
+<dd> Find the critical points of \(f\text{,}\) if any, and identify the local max and min.</dd>
+</dl>
+<p id="p-221"><em class="emphasis">Information from \(f''(x)\text{:}\)</em></p>
+<dl class="description-list">
+<dt id="li-275">8. Concavity:</dt>
+<dd> Find \(f''(x)\text{,}\) determine when \(f''(x) \gt 0\) (\(f\) is concave up) and when \(f''(x) \lt 0\) (\(f\) is concave down).</dd>
+<dt id="li-276">9. Inflection points:</dt>
+<dd> Find the inflection points of \(f\text{,}\) if any.</dd>
+</dl>
+<p id="p-222">And finally...</p>
+<dl class="description-list">
+<dt id="li-277">10. Sketch the graph:</dt>
+<dd> Plot key points (intercepts, critical points, local max and min, points of inflection), and sketch the curve together with its asymptotes.</dd>
+</dl></article></section><section class="references" id="references-27"><h3 class="heading hide-type">
+<span class="type">Further readings</span> <span class="codenumber">6.4.3</span> <span class="title">Further readings</span>
+</h3>
+<article class="bib" id="biblio-33"><div class="bibitem">[1]</div>  <div class="bibentry"><a class="external" href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_curve_sketch.html" target="_blank">Section 3.6 in CLP1</a></div></article></section></section></div></main>
+</div>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="review">
+	<title>Review</title>
+	
+	<introduction>
+		<p>In this section we review things that every calculus student should know (but is afraid to ask).</p>
+
+	</introduction>
+
+	<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Perform algebraic manipulations such as factorization, simplification, rationalization and completion of the square.</li>
+				<li>Determine and state the domain and range of basic functions (root, rational) using interval notation.</li>
+				<li>Determine whether a curve in the plane represents the graph of a function using the vertical line test.</li>
+				<li>Determine whether a function is rational, algebraic, or trigonometric.</li>
+				<li>Sketch the graphs of lines, parabolas, the basic trigonometric functions, and functions involving absolute values.</li>
+				<li>Sketch the graphs of circles, ellipses, and hyperbolas.</li>
+				<li>Solve simple equations (linear, quadratic, and trigonometric), and simple inequalities (including inequalities involving absolute values).</li>
+				<li>Determine the equation of a line using the slope-intercept form and the point-slope form.</li>
+				<li>Convert degrees into radians and vice versa.</li>
+				<li>Recall the definition of all trigonometric ratios and use them to determine all trigonometric ratios from a given trigonometric ratio.</li>
+				<li>Recall the trigonometric ratios of special angles on the unit circle.</li>
+				<li>Determine the angle corresponding to a given trigonometric ratio.</li>
+			</ul>
+		</objectives>
+
+
+	<section xml:id="section-algebra">
+		<title>Algebra</title>
+
+			<subsection xml:id="subsection-algebra-things">
+			<title>Things to know</title>
+
+			<ul>
+				<li>If <m>ax^2+bx+c=0</m>, the roots are <m> x=\frac{-b\pm \sqrt{b^2-4ac}}{2a}</m>; the sum of the roots is <m>-b/a</m>; the product of the roots is <m>c/a</m>.</li>
+				<li>
+					<m> x^{-r} = \frac{1}{x^r}.</m>
+				</li>
+				<li>
+					<m> x^r x^s=x^{r+s}</m>.
+				</li>
+				<li>
+					<m>x^{1/n} = \sqrt[n]{x},</m> for <m>n</m> integer. If <m>n</m> is even, then <m>x</m> must be non-negative and <m>\sqrt[n]{x}</m> denotes the non-negative root of <m>x</m>.</li>
+					<li>
+						<m>\left( x^r \right)^s = x^{r \cdot s}</m>, assuming that <m>x \geq 0</m>. Note that care must be taken if <m>x</m> is negative. For instance, <m>(x^2)^{1/2} \neq x</m> if <m>x \lt 0</m>; rather, <m>(x^2)^{1/2} = |x|</m>.</li>
+					<li>Finally, avoid common mistakes: remember that, in general,
+						<md><mrow>\sqrt{x+y} \neq \sqrt{x} + \sqrt{y},</mrow><mrow>\frac{1}{x+y} \neq \frac{1}{x} + \frac{1}{y},</mrow><mrow> (x+y)^2 \neq x^2 + y^2.</mrow></md></li>
+			</ul>
+		</subsection>
+		<subsection xml:id="subsection-algebra-videos">
+			<title>Review videos</title>
+			<introduction><p>The following review videos may be useful:</p></introduction>
+			<figure>
+				<video youtube="huW3DPsY9VY" xml:id="video-R1"></video>
+				<caption>A review video on quadratic functions</caption>
+			</figure>
+
+			<figure>
+				<video youtube="VT8E3HTWJpM" xml:id="video-R2"></video>
+				<caption>A review video on completing squares and zeros of quadratic functions</caption>
+			</figure>
+
+			<figure>
+				<video youtube="ryzROWyVg0M" xml:id="video-R3"></video>
+				<caption>A review video on power functions</caption>
+			</figure>
+
+		</subsection>
+	</section>
+
+
+	<section xml:id="section-functions">
+		<title>Functions</title>
+		<subsection xml:id="subsection-functions-things">
+			<title>Things to know</title>
+			<p>A <term>function</term> <m>f</m> is a rule that assigns to each element <m>x</m> in a set <m>D</m> exactly one element, called <m>f(x)</m>, in a set <m>E</m>.</p>
+					<ul>
+						<li><term>Domain and range:</term> The set <m>D</m> is called the <term>domain</term> of <m>f</m>, while the <term>range</term> of <m>f</m> is the set of all possible values of <m>f(x)</m> as <m>x</m> varies through the domain.</li>
+						<li><term>Graph of a function:</term> all points in the <m>xy</m>-plane such that <m>y=f(x)</m> with <m>x</m> in the domain of <m>f</m>.</li>
+						<li><term>Vertical line test:</term> A curve in the <m>xy</m>-plane is the graph of a function of <m>x</m> if and only if no vertical line intersects the curve more than once.</li>
+						<li><term>Piecewise defined functions:</term> Functions that are defined using different formulae for different parts of their domains.</li>
+						<li><term>Absolute value function:</term> <m>f(x) = |x|</m> is defined by
+						<me>
+|x| = \begin{cases} x \amp \text{for $x\geq 0$},\\
+								-x \amp \text{for $x\lt 0$}.
+								\end{cases}.</me></li>
+						<li><term>Increasing and decreasing functions:</term> A function is <term>increasing</term> (resp. <term>decreasing</term>) on some interval <m>I</m> if <m>f(x_1)\lt f(x_2)</m> (resp. <m>f(x_1) \gt f(x_2)</m>) for all <m>x_1, x_2 \in I</m> such that <m>x_1 \lt x_2</m> (resp. <m>x_1 \gt x_2</m>).</li>
+						<li><term>Odd and even functions:</term> A function <m>f</m> such that <m>f(x) = f(-x)</m> is <term>even</term>, while if <m>f(x) = - f(-x)</m> it is <term>odd</term>.</li>
+						<li><term>Transformations of functions:</term>
+							<ul>
+								<li>Vertical shift: <m>y = f(x) + k</m>,</li><li>Horizontal shift: <m>y = f(x -k)</m>,</li><li>Vertical stretch: <m>y = c f(x)</m>,</li><li>Horizontal stretch: <m>y = f(x/c)</m>,</li><li>Reflection about the <m>x</m>-axis: <m>y = - f(x)</m>,</li><li>Reflection about the <m>y</m>-axis: <m>y = f(-x)</m>,</li><li>Composition of functions: <m>(f \circ g)(x) = f(g(x))</m>. Note that the domain of <m>f \circ g</m> is the set of all <m>x</m> in the domain of <m>g</m> such that <m>g(x)</m> is in the domain of <m>f</m>.</li>
+							</ul>
+						</li>
+						<li><term>Types of functions:</term>
+							<ul>
+								<li><term>Linear function:</term> <m>f(x) = mx + b</m>. Its graph is a line with slope <m>m</m> and <m>y</m>-intercept <m>b</m>.</li>
+								<li><term>Polynomial function:</term> <m>f(x) = a_n x^n + a_{n-1} x^{n-1} + \ldots + a_1 x + a_0</m>. The <term>degree</term> of <m>f(x)</m> is <m>n</m>. When <m>n=2</m>, <m>f(x)</m> is called <term>quadratic</term>, while it is called <term>cubic</term> if <m>n=3</m>.</li>
+								<li><term>Power function:</term> <m>f(x) = x^a</m>.  If <m>a</m> is a positive integer, then <m>f(x)</m> is a particular example of a polynomial function. If <m>a=1/n</m> with <m>n</m> a positive integer, then <m>f(x)</m> is a <term>root function</term> (for example, for <m>a=1/2</m> it is the familiar square root function <m>f(x) = x^{1/2} = \sqrt{x}</m>). For <m>a=-1</m>, it is the <term>reciprocal function</term> <m>f(x) = 1/x</m>.</li>
+								<li><term>Rational function:</term> <m>f(x) = \frac{P(x)}{Q(x)}</m> where <m>P(x)</m> and <m>Q(x)</m> are polynomial functions.</li>
+								<li><term>Algebraic function:</term> A function that can be constructed using algebraic operations (such as addition, subtraction, multiplication, division, and taking roots) starting with a polynomial function. All rational functions are clearly algebraic.</li>
+							</ul>
+						</li>
+					</ul>
+				</subsection>
+
+	<subsection xml:id="subsection-functions-videos">
+			<title>Review videos</title>
+			<introduction><p>The following review videos may be useful:</p></introduction>
+			<figure>
+				<video youtube="onmTUoOu8sE" xml:id="video-R5"></video>
+				<caption>A review video on functions</caption>
+			</figure>
+
+			<figure>
+				<video youtube="Y0cqY8Zf6AQ" xml:id="video-R6"></video>
+				<caption>A review video on transformations of functions</caption>
+			</figure>
+
+			<figure>
+				<video youtube="90I1XKJV8tI" xml:id="video-R7"></video>
+				<caption>A review video on composition of functions</caption>
+			</figure>
+
+		</subsection>
+
+	</section>
+
+	<section xml:id="section-geometry">
+		<title>Analytic geometry</title>
+		<subsection xml:id="subsection-geometry-things">
+			<title>Things to know</title>
+			<ul>
+				<li><term>Lines:</term>
+					<ul>
+						<li>Given two points <m>P_1(x_1,y_1)</m> and <m>P_2(x_2, y_2)</m> in the <m>xy</m>-plane,
+						<md><mrow> \Delta x =\amp x_2-x_1\qquad \text{is called the change in x, or the ``run'',}</mrow>
+							<mrow>\Delta y =\amp y_2-y_1\qquad \text{is called the change in y, or the ``rise''.}</mrow></md>
+								If <m>x_1\neq x_2</m>, the line passing through the points <m>P_1</m> and <m>P_2</m> is non-vertical, and its slope is
+								<me>m=\frac{y_2-y_1}{x_2-x_1}=\frac{\Delta y}{\Delta x}=\frac{\text{rise}}{\text{run}}</me></li>
+							<li>If <m>P_1 \neq P_2</m> but <m>\Delta y = 0</m> then <m>m=0</m> and the line is <term>horizontal</term>. If <m>P_1 \neq P_2</m> but <m>\Delta x = 0</m> then the line is vertical, and its slope is undefined. A vertical line is not the graph of a function, since it does not pass the vertical line test.</li>
+							<li> The equation of a line has the form <m>y = m x + b</m>, where <m>m</m> is the <term>slope</term> and <m>b</m> is the <term><m>y</m>-intercept</term>.</li>
+							<li>Two lines <m>y = m_1 x + b_1</m> and <m>y = m_2 x + b_2</m> are <term>parallel</term> if <m>m_1 = m_2</m>. They are <term>perpendicular</term> if <m>m_1 = - 1/m_2</m>.</li>
+							<li>To find the equation of the line with a given slope <m>m=a</m> passing through a point <m>P(x_1,y_1)</m>, we can use the <term>point-slope formula</term>:
+							<me>y-y_1 = m(x-x_1).</me>
+								We expand and gather terms to get an equation of the form <m>y=mx + b</m>.</li>
+							<li>To find the equation of the line passing through two points <m>P_1(x_1,y_1)</m> and <m>P_2(x_2,y_2)</m>, we first determine that the slope of the line is
+							<me>m = \frac{y_2-y_1}{x_2-x_1},</me>
+and then substitute into the point-slope formula to get
+							<me>y-y_1 = \frac{y_2-y_1}{x_2-x_1} (x-x_1).</me>
+								We expand and gather terms to get an equation of the form <m>y=mx+b</m>.</li>
+							<li>The distance between two points <m>P_1(x_1,y_1)</m> and <m>P_2(x_2, y_2)</m> is
+							<me>d = \sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}.</me>
+						</li>
+					</ul>
+				</li>
+				<li><term>Triangles:</term> The area of a triangle is <m>A = \frac{1}{2} b h</m>, where <m>b</m> is the base and <m>h</m> the height.</li>
+				<li><term>Circles:</term>
+					<ul>
+						<li> The equation of a circle with centre <m>(h,k)</m> and radius <m>r</m> is
+						<me>(x-h)^2 + (y-k)^2 = r^2.</me>
+					</li>
+					<li> The area of a circle is <m>A = \pi r^2</m>.</li>
+					<li>The circumference of a circle is <m>C = 2 \pi r</m>.</li>
+					<li>The area of a sector of a circle is <m>A = \frac{1}{2} \theta r^2</m> where <m>\theta</m> is the angle in radians.</li>
+					<li>The length of an arc is <m>L = \theta r</m>.</li>
+				</ul>
+			</li>
+			<li><term>Parabolas:</term> A parabola is the graph of a function of the form <m> y = a x^2 + b x + c</m>.</li>
+			<li><term>Ellipses:</term> The equation of an ellipse with centre <m>(h,k)</m> is
+			<me>\frac{(x-h)^2}{a^2} + \frac{(y-k)^2}{b^2} = 1.</me>
+		</li>
+		<li><term>Hyperbolas:</term> The equation of a hyperbola with <q>centre</q> <m>(h,k)</m> is
+		<me>\frac{(x-h)^2}{a^2} - \frac{(y-k)^2}{b^2} = 1.</me>
+	</li>
+	<li><term>Three-dimensional objects:</term>
+		<ul>
+			<li>The volume of a sphere of radius <m>r</m> is <m>V = \frac{4}{3} \pi r^3</m>.</li>
+			<li>The surface area of a sphere is <m>A = 4 \pi r^2</m>.</li>
+			<li>The volume of a cylinder is <m>V = \pi r^2 h</m> where <m>r</m> is the radius and <m>h</m> the height.</li>
+			<li>The volume of a right circular cone is <m>V = \frac{1}{3} \pi r^2 h</m>.</li>
+		</ul>
+	</li>
+					</ul>
+
+		</subsection>
+	</section>
+
+	<section xml:id="section-trigonometry">
+		<title>Trigonometry</title>
+		<subsection xml:id="subsection-trigonometry-things">
+			<title>Things to know</title>
+			<ul>
+				<li>To convert angles between degrees and radians: <m>180^o = \pi \text{ radians}</m>.</li>
+						<li>A point <m>(x,y)</m> on the unit circle at angle <m>\theta</m> with respect to the positive side of the <m>x</m>-axis (positive angle meaning counterclockwise rotation) has coordinates <m>(x,y) = (\cos \theta, \sin \theta)</m>.</li>
+						<li>Given a right triangle,
+						<me>\sin \theta = \frac{\text{opposite}}{\text{hypotenuse}}, \qquad \cos \theta = \frac{\text{adjacent}}{\text{hypotenuse}}.</me></li>
+					<li>The four other trig functions can be obtained from <m>\sin \theta</m> and <m>\cos \theta</m> as:
+					<me>\tan \theta = \frac{\sin \theta}{\cos \theta}, \qquad \cot \theta = \frac{\cos \theta}{\sin \theta}, \qquad \sec \theta = \frac{1}{\cos \theta}, \qquad \csc \theta = \frac{1}{\sin \theta}.</me></li>
+				<li><p>Some useful trigonometric identities:</p>
+				<ul>
+					<li><md><mrow>\sin^2 A + \cos^2 A = 1, \qquad \tan^2 A + 1 = \sec^2 A,</mrow><mrow> 1 + \cot^2 A = \csc^2 A.</mrow></md>
+							Note that you only need to remember the first one, you can derive the other two from it.</li>
+						<li><md><mrow>\sin(A \pm B) = \sin A \cos B \pm \cos A \sin B,</mrow><mrow> \cos(A \pm B) = \cos A \cos B \mp \sin A \sin B.</mrow></md></li>
+						<li><md><mrow>\sin 2 A = 2 \sin A \cos A,</mrow><mrow> \cos 2 A = \cos^2 A - \sin^2 A = 2 \cos^2 A - 1 = 1 - 2 \sin^2 A.</mrow></md></li>
+						<li><me>\sin^2 A = \frac{1}{2} (1 - \cos 2 A), \qquad \cos^2 A = \frac{1}{2} (1 + \cos 2 A ).</me></li>
+				</ul>
+				</li>
+			</ul>
+		</subsection>
+
+
+	<subsection xml:id="subsection-trigonometry-videos">
+			<title>Review videos</title>
+			<introduction><p>The following review video may be useful:</p></introduction>
+			<figure>
+				<video youtube="weUyNxzA5LM" xml:id="video-R4"></video>
+				<caption>A review video on trigonometry</caption>
+			</figure>
+
+		</subsection>
+
+	</section>
+				
+
+	
+</chapter>
+

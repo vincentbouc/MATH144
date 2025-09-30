@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="applications_of_differentiation">
+	<title>Applications of differentiation</title>
+	
+	<section xml:id="section-app-related">
+		<title>Related rates</title>
+
+		<introduction>
+			<p>We now study a few applications of differentiation. This is fun stuff! Our first application concerns problems involving relationships between quantities that are changing in time. Such problems are called <q>related rate</q> problems, and can usually be solved via differentiation.</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Introduce notation to express a written problem involving rates of change in terms of derivatives.</li>
+				<li>Solve various problems from physics, chemistry, biology, etc., involving relationships between changing quantities by applying differentiation techniques (related rates problems).</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-related-videos">
+			<title>Instructional video</title>
+			<video youtube="goTaQeHmzoI"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-related-summary">
+			<title>Key concepts</title>
+			<note><title>Strategy to solve related problems</title>
+				<ol>
+					<li>Read the problem carefully.</li>
+					<li>Draw a picture if possible.</li>
+					<li>Introduce notation. Assign symbols to all quantities that are functions of time.</li>
+					<li>Express the given information and the desired rate of change in terms of derivatives.</li>
+					<li>Write an equation that relates the various quantities of the problem. If necessary, use the geometry of the situation to eliminate one of the variables by substitution.</li>
+					<li>Differentiate both sides of the equation with respect to <m>t</m>.</li>
+					<li>Substitute the given information into the new equation and solve for the desired rate of change.</li>
+				</ol>
+			</note>
+		</subsection>
+
+			<references>
+				<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_rrates.html">Section 3.2 in CLP1</url></biblio>
+			</references>
+
+	</section>
+
+	<section xml:id="section-app-optimization">
+		<title>Optimization</title>
+
+		<introduction>
+			<p>Our next application concerns <q>optimization problems</q>. Suppose that you are interested in maximizing (or minimizing) a certain quantity, which may depend on a number of factors. How can you determine how these factors should be adjusted so that the quantity of interest is maximized (or minimized)? It turns out that differentiation is the tool of choice for answering questions of this type.</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Introduce notation to transform an optimization problem into a calculus question about finding the extremum of a function.</li>
+				<li>Solve various optimization problems from physics, chemistry, economics, population dynamics, etc. by applying calculus techniques to find the extremum of a function.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-optimization-videos">
+			<title>Instructional video</title>
+			<video youtube="fzflFNwp5GQ"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-optimization-summary">
+			<title>Key concepts</title>
+			<note><title>Strategy to solve optimization problems</title>
+				<ol>
+					<li>Read the problem carefully.</li>
+					<li>Draw a picture if possible.</li>
+					<li>Introduce notation. Assign a symbol (say <m>Q</m>) to the quantity that is to be maximized or minimized, and symbols to the other unknown quantities relevant to the problem.</li>
+					<li>Write an equation for <m>Q</m> in terms of the other unknowns of the problem. If <m>Q</m> is expressed in terms of more than one variables, use the information of the problem to find relationships between these variables, and eliminate all but one the variables in the expression for <m>Q</m>. Then <m>Q</m> will be expressed as a function of a single variable, say <m>Q = f(x)</m>.</li>
+					<li>Find the absolute maximum or minimum value of <m>f(x)</m> over the range of <m>x</m> allowed by the problem. If this is a closed interval in <m>x</m>, you can use the closed interval method, otherwise, you need to find the local min or max and justify why a given local min or a max is the absolute max or min of <m>f(x)</m>.</li>
+				</ol>
+
+			</note>
+		</subsection>
+
+			<references>
+				<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_rrates.html">Section 3.5 in CLP1</url></biblio>
+			</references>
+
+	</section>
+
+	<section xml:id="section-app-linear">
+		<title>Linear approximation</title>
+
+
+
+		<introduction>
+			<p>When we introduced the concept of derivative in <xref ref="preview" /> and <xref ref="section-differentiation-derivative" />, we studied how the derivative can be understood geometrically as calculating the slope of the tangent line to the graph of a function at a point. Moreover, we mentioned that if we zoom in on the graph of the function near this point, the tangent line becomes closer and closer to the graph of the function. In other words, it provides a fairly good approximation of the function near that point. This is the idea of <q>linear approximations</q>.</p>
+			<p>In fact, calculus could be understood as a theory of approximations: the derivative is a machinery that allows us to construct polynomial approximations of functions. The linear approximation, which corresponds to the tangent line, is the degree one polynomial approximation of a function at a point.</p>
+
+			<p>In this section we study the idea of linear approximations in more detail, and explore how it can be applied in various problems in the physical sciences.</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Find the linear approximation of a function at a given point.</li>
+				<li>Illustrate the relation between the function and its linear approximation.</li>
+				<li>Use the linear approximation of a function at a point to approximate the value of the function near this point.</li>
+				<li>Deduce whether a linear approximation over- or under-estimates the exact value of a function from information about concavity of the function.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-linear-videos">
+			<title>Instructional video</title>
+			<video youtube="sgbPy_tkfwA"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-linear-summary">
+			<title>Key concepts</title>
+			<note><title>Linear approximation and linearization</title>
+				<p>Recall that the tangent line of a differentiable function <m>f(x)</m> at point <m>(a,f(a))</m> is <me>y=f(a)+f'(a)(x-a).</me>
+						For <m>x</m> values very close to <m>a</m> the graph of <m>f(x)</m> is very close to the graph of the tangent line. Then, we can use the tangent line to obtain the approximation <me>f(x) \approx f(a)+f'(a)(x-a);</me> this is called the <term>linear approximation</term> of <m>f(x)</m> at <m>a</m>.</p>
+
+					<p>The function <me>L(x)=f(a) + f'(a)(x-a)</me> is called the <term>linearization of <m>f</m> at <m>a</m></term>.</p>
+				</note>
+			</subsection>
+
+			<references>
+				<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_DIFFTaylor.html">Section 3.4 in CLP1</url></biblio>
+			</references>
+
+	</section>
+
+	<section xml:id="section-app-taylor">
+		<title>Taylor polynomials</title>
+
+
+		<introduction>
+			<p>In the previous section we studied the linear approximation of a function at a point. But why stop at linear polynomials? Wouldn't we be able to achieve better approximations if we looked for higher degree polynomials?</p>
+			<p>The answer is yes, and the result is what is called the <q>Taylor polynomials</q> of a function at a point. The degree <m>d</m> Taylor polynomial of a function at a point approximates that function near this point by a degree <m>d</m> polynomial. It turns out that the Taylor polynomials of a function at a point can be fully calculated using differentiation. I told you that calculus was a theory of approximations!</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Calculate the Taylor polynomials of a function, and compute its corresponding higher degree approximation at a given point.</li>
+				<li>Illustrate the relation between the function and its higher degree approximations.</li>
+				<li>Use the higher degree approximations of a function at a point to approximate the value of the function near this point.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-taylor-videos">
+			<title>Instructional video</title>
+			<video youtube="anEgFWVe1vQ"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-taylor-summary">
+			<title>Key concepts</title>
+			<note><title>Taylor polynomials</title>
+				<p>The idea of Taylor polynomials is to approximate a function <m>f(x)</m> at a point <m>x=a</m> by higher degree polynomials. The polynomial <me>T_d(x) = f(a) + f'(a)(x-a) + \frac{f''(a)}{2!}(x-a)^2 +\dots +\frac{f^{(d)}(a)}{d!}(x-a)^d,</me> where <m>k!= 1 \cdot 2 \cdot 3 \dots k</m>, is called the <term>degree <m>d</m> Taylor polynomial</term> of <m>f(x)</m> at <m>x = a</m>.</p>
+
+				<p>It satisfies the properties: <me>T_d(a)=f(a) \qquad \text{and} \qquad T_d^{(k)}(a)=f^{(k)}(a)</me> for all <m>k=1,2,\dots, d</m>.</p>
+			</note>
+
+			<note><title>The degree <m>d</m> polynomial approximation of a function at a point</title>
+
+				<p>The degree <m>d</m> approximation of <m>f(x)</m> at <m>x = a</m> is <me>f(x)\approx T_d(x),</me> where <m>T_d(x)</m> is the degree <m>d</m> Taylor polynomial of <m>f(x)</m> at <m>x=a</m>. When <m>d=1</m> we get the linear approximation of <m>f</m> at <m>x=a</m>, <me>f(x)\approx f(a) + f'(a)(x-a).</me> When <m>d=2</m> we get the quadratic approximation of <m>f</m> at <m>x=a</m>, <me>f(x)\approx f(a) + f'(a)(x-a) + \frac{f''(a)}{2}(x-a)^2.</me></p>
+			</note>
+
+			<note><title>The Taylor series</title>
+
+				<p>In fact, we could try to send <m>d \to \infty</m>; that would give an <q>approximation</q> of <m>f(x)</m> at <m>x=a</m> by an <q>infinite degree polynomial</q>. This can be made rigorous using sequence and series; namely, taking <m>d\to \infty</m> means taking the limit of the sequence of Taylor polynomials <m>T_d(x)</m>, and the result is the <term>Taylor series of <m>f(x)</m> at <m>x=a</m></term>. Reversing the process, one can think of the Taylor polynomials above as truncations (so-called <q>partial sums</q>) of the Taylor series of <m>f(x)</m> at <m>x=a</m>.</p>
+			</note>
+		</subsection>
+
+			<references>
+				<biblio><url href="https://www.math.ubc.ca/~CLP/CLP1/clp_1_dc/sec_DIFFTaylor.html">Section 3.4 in CLP1</url></biblio>
+			</references>
+
+	</section>
+
+	<section xml:id="section-app-newton">
+		<title>Newton's method</title>
+
+
+		<introduction>
+			<p>Our final application of differentiation is a very cool application of linear approximations. We study how repeated applications of linear approximations give rise to a very efficient numerical algorithm for finding roots of functions, known as <q>Newton's method</q>. We have already seen in <xref ref="section-functions-IVT" /> another method for finding roots of a function, namely the bisection method, which resulted from repeated applications of the Intermediate Value Theorem. It turns out that Newton's method is a much more efficient algorithm for finding roots of a function (however, Newton's method may sometime fail for some choices of initial conditions). In fact, one can use Newton's method to calculate square roots, such as <m>\sqrt{42}</m>, to fairly good accuracy, in your head!</p>
+		</introduction>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+			<ul>
+				<li>Explain and illustrate Newton's method.</li>
+				<li>Apply Newton's method to find approximations of all roots of a given function correct to a given number of decimal places.</li>
+				<li>Explain and illustrate why Newton's method may fail for certain choices of initial conditions.</li>
+			</ul>
+		</objectives>
+
+		<subsection xml:id="subsection-newton-videos">
+			<title>Instructional video</title>
+			<video youtube="LZrATWBLLdk"></video>
+		</subsection>
+
+		<subsection xml:id="subsection-newton-summary">
+			<title>Key concepts</title>
+			<note><title>Newton's method</title>
+				<p>To find a root <m>r</m> of a differentiable function <m>f(x)</m> near an <m>x</m>-value of <m>x_1</m>, we apply <term>Newton's Method</term>. The idea is to replace the function by its linearization at <m>x_1</m>, and then find the <m>x</m>-intercept <m>x_2</m> of the linearization, which is a first approximation of the root of <m>f(x)</m>. We then repeat the process at <m>x_2</m>, and so on, until we reach a desired numerical precision for the root of <m>f(x)</m>. More precisely:</p>
+				<ol>
+					<li>First we calculate <m>x_2</m>, the <m>x</m>-intercept of the tangent line of <m>f</m> at <m>(x_1,f(x_1))</m> (the linearization of <m>f</m> at <m>x_1</m>). We get <me>x_2=x_1-\frac{f(x_1)}{f'(x_1)}.</me></li>
+					<li>Then we find <m>x_3</m>, the <m>x</m>-intercept of the tangent line of <m>f</m> at <m>(x_2,f(x_2))</m>, and get <me>x_3=x_2-\frac{f(x_2)}{f'(x_2)}.</me></li>
+					<li>We can repeat this process as many times as desired. At each step, the <m>x</m>-intercept of the tangent line of <m>f</m> at <m>(x_n, f(x_n))</m> is given by <me>x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}.</me></li>
+					<li>If we want an answer valid for <m>k</m> decimal places, we stop the process when two successive values <m>x_n</m> and <m>x_{n+1}</m> have the exact same first <m>k</m> decimals. We conclude that <m>x_{n+1}</m> is then a root of <m>f(x)</m>, up to a precision of <m>k></m> decimal places.</li>
+				</ol>
+				<p>Note that Newton's method may sometimes converge very slowly. In fact, it can also fail, for a number of reasons, for instance if the starting point <m>x_1</m> is not chosen appropriately.</p>
+			</note>
+		</subsection>
+
+	</section>
+
+</chapter>
+
